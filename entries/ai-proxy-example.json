@@ -1,0 +1,25 @@
+{
+  "id": "ai-proxy-example",
+  "title": "AI Proxy Example",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/ai_proxy_example.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "Try OpenAI, Anthropic, Gemini, Mistral, and local Ollama models through JATOS’ AI proxies, keeping API keys out of participant browsers and add further restrictions and quotas. Requires JATOS 4.0 or newer.",
+  "tags": [
+    "AI Proxy"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/ai_proxy_example.png",
+    "alt": "AI Proxy Example screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  },
+  "listingContact": {
+    "provider": "email",
+    "accountId": "support@jatos.org"
+  }
+}

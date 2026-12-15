@@ -1,0 +1,22 @@
+{
+  "id": "group-and-batch-test",
+  "title": "Group & Batch Test",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/group_and_batch_test.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "Play around with JATOS' groups, group session and batch session",
+  "tags": [
+    "Group",
+    "and Batch session"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/GroupBatchTest.png",
+    "alt": "Group & Batch Test screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "bistable-perception",
+  "title": "Bistable Perception",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/bistable_perception.jzip",
+  "badges": [
+    "example"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_bistable.png",
+    "alt": "Bistable Perception screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

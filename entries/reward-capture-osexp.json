@@ -1,0 +1,22 @@
+{
+  "id": "reward-capture-osexp",
+  "title": "Attentional Capture",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/reward_capture.osexp.zip",
+  "badges": [
+    "example"
+  ],
+  "description": "Standard task to show how to use OSWeb with JATOS. See Example Studies for the archive import instructions.",
+  "tags": [
+    "OpenSesame",
+    "OSWeb"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_osweb_reward_capture.png",
+    "alt": "Attentional Capture screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

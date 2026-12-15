@@ -1,0 +1,22 @@
+{
+  "id": "jspsych-simple-reaction-time-task-with-resume-on-reload",
+  "title": "Simple Reaction Time Task with Resume on Reload",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/jspsych_simple_reaction_time_task_with_resume_on_reload.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "Go/NoGo task that continues the experiment where it was left after a reload in the browser. Requires JATOS 3.5.1 or newer.",
+  "tags": [
+    "jsPsych 8",
+    "Study session"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_gonogo.png",
+    "alt": "Simple Reaction Time Task with Resume on Reload screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

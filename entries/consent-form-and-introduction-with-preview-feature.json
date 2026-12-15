@@ -1,0 +1,21 @@
+{
+  "id": "consent-form-and-introduction-with-preview-feature",
+  "title": "Introduction and Consent with Preview Feature",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/consent_form_and_introduction_with_preview_feature.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "This mobile-friendly example just has an introduction component that includes a consent text.",
+  "tags": [
+    "Preview links"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_preview_showcase.png",
+    "alt": "Introduction and Consent with Preview Feature screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

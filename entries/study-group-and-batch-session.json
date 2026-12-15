@@ -1,0 +1,23 @@
+{
+  "id": "study-group-and-batch-session",
+  "title": "Study, Group, and Batch Session",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/study__group__and_batch_session.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "See JATOS’ three different session types in action.",
+  "tags": [
+    "Study",
+    "Group",
+    "and Batch session data"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/ChatExample_4.png",
+    "alt": "Study, Group, and Batch Session screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

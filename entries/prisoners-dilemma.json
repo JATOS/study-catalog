@@ -1,0 +1,22 @@
+{
+  "id": "prisoners-dilemma",
+  "title": "Prisoner's Dilemma",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/prisoners_dilemma.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "Game in which two workers interact with each other in the same study run.",
+  "tags": [
+    "Group Study",
+    "Group Direct Messaging"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_prisonersDilemma.png",
+    "alt": "Prisoner's Dilemma screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

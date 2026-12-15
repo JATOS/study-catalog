@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$ref": "study-fields.schema.json",
+  "properties": {
+    "listingContact": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "const": "github"
+            },
+            "accountId": {
+              "type": "string",
+              "pattern": "^[0-9]+$"
+            }
+          },
+          "required": [
+            "provider",
+            "accountId"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "provider": {
+              "const": "email"
+            },
+            "accountId": {
+              "type": "string",
+              "format": "email"
+            }
+          },
+          "required": [
+            "provider",
+            "accountId"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  },
+  "unevaluatedProperties": false
+}

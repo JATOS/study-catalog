@@ -1,0 +1,17 @@
+{
+  "id": "change-blindness",
+  "title": "Change Blindness",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/change_blindness.jzip",
+  "badges": [
+    "example"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_change_blindness.png",
+    "alt": "Change Blindness screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

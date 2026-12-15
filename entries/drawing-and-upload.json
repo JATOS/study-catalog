@@ -1,0 +1,18 @@
+{
+  "id": "drawing-and-upload",
+  "title": "Drawing",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/drawing_and_upload.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "Simple drawing app that lets you upload the image to JATOS. Requires JATOS 3.5.1 or newer.",
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_drawing-upload.png",
+    "alt": "Drawing screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

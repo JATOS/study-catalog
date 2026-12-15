@@ -1,0 +1,21 @@
+{
+  "id": "lexical-decision-using-jspsych",
+  "title": "Lexical Decision",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/lexical_decision_(using_jspsych).zip",
+  "badges": [
+    "example"
+  ],
+  "description": "Participants classify whether a string of letters is a word or a nonword. From factorsdb. See Example Studies for the archive import instructions.",
+  "tags": [
+    "jsPsych"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_lexicalDecision_word.png",
+    "alt": "Lexical Decision screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

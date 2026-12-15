@@ -1,0 +1,21 @@
+{
+  "id": "survey-js-ui-example",
+  "title": "Demographic and Survey Questions",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/survey.js_ui_example.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "SurveyJS is an easy to use library with a great online interface to create surveys and questionaires.",
+  "tags": [
+    "SurveyJS"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/survey-js-screenshot.png",
+    "alt": "Demographic and Survey Questions screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

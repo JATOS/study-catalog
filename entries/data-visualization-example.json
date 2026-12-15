@@ -1,0 +1,21 @@
+{
+  "id": "data-visualization-example",
+  "title": "Plot Data",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/data_visualization_-_example.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "A slightly different use for JATOS: as a regular server to display an HTML page that displays study results.",
+  "tags": [
+    "Highcharts"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_dataDisplay_scatter.png",
+    "alt": "Plot Data screenshot"
+  },
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

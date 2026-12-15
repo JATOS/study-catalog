@@ -1,0 +1,33 @@
+{
+  "id": "rdk",
+  "title": "Random Dot Kinematogram",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/rdk.zip",
+  "badges": [
+    "example"
+  ],
+  "description": "A random dot kinematogram (RDK) for online visual psychophysics and the use in web browsers. By Sivananda Rajananda, Hakwan Lau, Brian Odegaard (preprint). See Example Studies for the archive import instructions.",
+  "tags": [
+    "jsPsych"
+  ],
+  "screenshot": {
+    "url": "https://www.jatos.org/img/example-studies/Screenshot_rdk.png",
+    "alt": "Random Dot Kinematogram screenshot"
+  },
+  "authors": [
+    {
+      "name": "Sivananda Rajananda"
+    },
+    {
+      "name": "Hakwan Lau"
+    },
+    {
+      "name": "Brian Odegaard"
+    }
+  ],
+  "publicationUrl": "https://doi.org/10.1101/192377",
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}

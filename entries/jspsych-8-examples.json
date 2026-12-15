@@ -1,0 +1,17 @@
+{
+  "id": "jspsych-8-examples",
+  "title": "jsPsych 8 Examples",
+  "downloadUrl": "https://github.com/JATOS/JATOS_examples/raw/main/examples/jspsych_8_examples.jzip",
+  "badges": [
+    "example"
+  ],
+  "description": "79 different demos/examples with jsPsych. Requires JATOS 3.5.1 or newer.",
+  "tags": [
+    "jsPsych 8"
+  ],
+  "sourceUrl": "https://github.com/JATOS/JATOS_examples",
+  "license": {
+    "name": "Apache 2.0",
+    "url": "https://github.com/JATOS/JATOS_examples/blob/main/LICENSE"
+  }
+}
