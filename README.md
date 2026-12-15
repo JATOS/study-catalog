@@ -33,8 +33,10 @@ edit and removal requests before accepting changes to listings.
 ## Submitting or changing a listing
 
 Use the [catalog issue forms](https://github.com/JATOS/study-catalog/issues/new/choose).
-A maintainer reviews submissions, checks that the archive downloads and imports,
-and adds or updates the entry in a pull request. Confirm the requester's authority
+New-study issues trigger a workflow that validates the submitted metadata and
+opens a pull request. A maintainer reviews the metadata and checks that the
+archive downloads and imports into JATOS before merging. Changes to existing
+listings are handled by maintainers. Confirm the requester's authority
 before replacing an archive or removing a listing. Source entries may record an
 optional listing contact.
 

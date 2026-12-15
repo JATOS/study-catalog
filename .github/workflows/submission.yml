@@ -1,0 +1,78 @@
+name: Prepare study submission
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+concurrency:
+  group: study-submission-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: startsWith(github.event.issue.title, 'Study submission:')
+    runs-on: ubuntu-latest
+    env:
+      ISSUE_NUMBER: ${{ github.event.issue.number }}
+      BASE_BRANCH: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: existing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="catalog/submission-$ISSUE_NUMBER"
+          count=$(gh pr list --head "$branch" --state all --json number --jq length)
+          echo "count=$count" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.existing.outputs.count == '0'
+        with:
+          python-version: '3.12'
+          cache: pip
+      - if: steps.existing.outputs.count == '0'
+        run: python -m pip install -r requirements.txt
+      - id: entry
+        if: steps.existing.outputs.count == '0'
+        run: |
+          path=$(python prepare_submission.py "$GITHUB_EVENT_PATH" | tail -n 1)
+          echo "path=$path" >> "$GITHUB_OUTPUT"
+        shell: bash
+      - if: failure() && steps.entry.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "A catalog pull request could not be prepared. Please see the [validation log]($RUN_URL). A maintainer can review the submission here."
+      - id: app
+        if: steps.entry.outcome == 'success'
+        uses: actions/create-github-app-token@v3
+        with:
+          client-id: ${{ vars.CATALOG_APP_CLIENT_ID }}
+          private-key: ${{ secrets.CATALOG_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+      - if: steps.entry.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+          ENTRY_PATH: ${{ steps.entry.outputs.path }}
+        run: |
+          branch="catalog/submission-$ISSUE_NUMBER"
+          # Reuse a branch left behind if a previous run pushed before PR creation failed.
+          if [ -z "$(git ls-remote --heads origin "refs/heads/$branch")" ]; then
+            git config user.name "jatos-study-catalog-bot[bot]"
+            git config user.email "jatos-study-catalog-bot[bot]@users.noreply.github.com"
+            git add -- "$ENTRY_PATH"
+            git commit -m "Add catalog submission #$ISSUE_NUMBER"
+            gh auth setup-git
+            git push origin "HEAD:refs/heads/$branch"
+          fi
+          gh pr create --base "$BASE_BRANCH" --head "$branch" \
+            --title "Add catalog submission #$ISSUE_NUMBER" \
+            --body "$(printf 'Closes #%s\n\nReview the listing metadata and verify that the archive downloads and imports into JATOS before merging.' "$ISSUE_NUMBER")"
