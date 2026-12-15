@@ -1,0 +1,28 @@
+name: Edit or remove a listing
+description: Request a listing change or report a broken download.
+title: "Listing request: "
+body:
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - Edit a listing
+        - Remove a listing
+        - Report a broken download
+    validations:
+      required: true
+  - type: input
+    id: study
+    attributes:
+      label: Study ID or title
+      description: Enter the listing ID from its source filename or the exact title displayed in the catalog.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Requested change
+      description: Describe the change and include any replacement links. Maintainers may verify requests to change or remove listings.
+    validations:
+      required: true

@@ -1,0 +1,79 @@
+name: Submit a study
+description: List a downloadable study in the JATOS Study Catalog.
+title: "Study submission: "
+body:
+  - type: markdown
+    attributes:
+      value: This submission is public. Share a study archive that you are authorized to distribute and that contains no participant data or credentials.
+  - type: input
+    id: title
+    attributes:
+      label: Study title
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+      description: Enter the people, teams, or organizations to credit.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: Describe what someone can do with the study after importing it.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      description: Include an SPDX identifier or a link to the license terms.
+    validations:
+      required: true
+  - type: input
+    id: download
+    attributes:
+      label: JZIP download URL
+      description: Use a public HTTPS link that downloads the .jzip file.
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      placeholder: "jsPsych, reaction time"
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+  - type: input
+    id: publication
+    attributes:
+      label: Publication URL
+      description: Link to the paper or preprint, if available.
+  - type: input
+    id: archive
+    attributes:
+      label: Archive URL
+      description: Link to the record for the archived study materials, if available.
+  - type: input
+    id: screenshot
+    attributes:
+      label: Screenshot URL
+  - type: input
+    id: screenshot-alt
+    attributes:
+      label: Screenshot description
+      description: Briefly describe what the image shows if you provide a screenshot.
+  - type: input
+    id: study-version
+    attributes:
+      label: Study version
+      placeholder: "1.0"
+  - type: input
+    id: jatos-versions
+    attributes:
+      label: Tested with JATOS
+      description: List the JATOS versions you tested the submitted archive with.

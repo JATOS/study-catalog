@@ -30,22 +30,20 @@ The Hello World source entry shows a GitHub listing contact and AI Proxy
 Example shows an email contact. The public feed omits both contacts. Review
 edit and removal requests before accepting changes to listings.
 
-## Preview in the docs
+## Submitting or changing a listing
 
-From this directory, copy the React page and stylesheet into the docs checkout,
-then copy the preview feed:
+Use the [catalog issue forms](https://github.com/JATOS/study-catalog/issues/new/choose).
+A maintainer reviews submissions, checks that the archive downloads and imports,
+and adds or updates the entry in a pull request. Confirm the requester's authority
+before replacing an archive or removing a listing. Source entries may record an
+optional listing contact.
 
-```bash
-cp preview/Study-Catalog.jsx preview/Study-Catalog.module.css ~/Downloads/JATOS_docs/src/pages/
-mkdir -p ~/Downloads/JATOS_docs/static/study-catalog
-cp preview/studies.json ~/Downloads/JATOS_docs/static/study-catalog/
-```
+## Publishing
 
-Search for **Random Dot Kinematogram** to see a study with a source link, a DOI,
-and illustrative version fields. **Webcam Eye Tracking with SaccadeJS** also
-includes illustrative version fields. Publish the generator output, not this
-preview feed.
+In repository **Settings → Pages**, select **GitHub Actions** as the publishing
+source. The catalog workflow validates pull requests and publishes the generated
+feed after a push to `main`. You can also run the workflow manually on `main`.
 
-Run `npm start` in the docs checkout and open
-`http://localhost:3000/Study-Catalog`. To fetch an independently hosted feed,
-set `customFields.studyCatalogFeedUrl` in the Docusaurus config to its URL.
+Use the deployed Pages URL followed by `/studies.json` for
+`customFields.studyCatalogFeedUrl` in the JATOS docs. For a local preview,
+generate the feed into `JATOS_docs/static/study-catalog/studies.json`.
