@@ -5,11 +5,12 @@ badges:
 - example
 description: Record audio and upload as a file to JATOS. Bases on web-dictaphone and uses
   getUserMedia and MediaRecorder API for recording audio snippets, and The Web Audio API for
-  visualizations. Requires JATOS 3.5.1 or newer.
+  visualizations.
 screenshot:
   url: https://www.jatos.org/img/example-studies/audio-recording-example.png
   alt: Audio Recording screenshot
-sourceUrl: https://github.com/JATOS/JATOS_examples
+sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/audio-recording-example
 license:
   name: Apache 2.0
-  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
+minJatosVersion: 3.5.1

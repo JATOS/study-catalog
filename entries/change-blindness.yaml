@@ -6,7 +6,9 @@ badges:
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_change_blindness.png
   alt: Change Blindness screenshot
-sourceUrl: https://github.com/JATOS/JATOS_examples
+sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/changeBlindness
 license:
   name: Apache 2.0
-  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
+minJatosVersion: 3.5.1
+description: Compare alternating images and try to spot what changes between them.

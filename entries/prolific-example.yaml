@@ -7,7 +7,8 @@ description: Example on how to redirect in the end of the study back to Prolific
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_consent_form.png
   alt: Prolific Example screenshot
-sourceUrl: https://github.com/JATOS/JATOS_examples
+sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/prolific
 license:
   name: Apache 2.0
-  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
+minJatosVersion: 3.5.1

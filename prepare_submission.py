@@ -17,7 +17,7 @@ HEADINGS = {
     'Study title', 'Authors', 'Short description', 'License',
     'JZIP download URL', 'Tags', 'Source URL', 'Publication URL',
     'Archive URL', 'Screenshot URL', 'Screenshot description',
-    'Study version', 'Tested with JATOS',
+    'Study version', 'Minimum JATOS version',
 }
 
 
@@ -54,7 +54,8 @@ def prepare(issue):
     number = issue['number']
     if type(number) is not int or number < 1:
         raise ValueError('Invalid issue number')
-    required = ('Study title', 'Authors', 'Short description', 'License', 'JZIP download URL')
+    required = ('Study title', 'Authors', 'Short description', 'License', 'JZIP download URL',
+                'Minimum JATOS version')
     missing = [field for field in required if field not in fields]
     if missing:
         raise ValueError('Missing form fields: ' + ', '.join(missing))
@@ -68,6 +69,7 @@ def prepare(issue):
         'license': {'name': fields['License']},
         'downloadUrl': fields['JZIP download URL'],
         'badges': ['community'],
+        'minJatosVersion': fields['Minimum JATOS version'],
     }
     for field, key in {
         'Source URL': 'sourceUrl', 'Publication URL': 'publicationUrl',
@@ -77,8 +79,6 @@ def prepare(issue):
             entry[key] = fields[field]
     if 'Tags' in fields:
         entry['tags'] = split_list(fields['Tags'])
-    if 'Tested with JATOS' in fields:
-        entry['testedWithJatos'] = split_list(fields['Tested with JATOS'], r'[,\s]+')
     if 'Screenshot URL' in fields or 'Screenshot description' in fields:
         if not {'Screenshot URL', 'Screenshot description'} <= fields.keys():
             raise ValueError('Provide both a screenshot URL and a screenshot description')
