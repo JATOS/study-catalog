@@ -1,0 +1,16 @@
+id: clock-drawing
+title: Clock Drawing
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/clock_drawing.jzip
+badges:
+- example
+description: Submit images as result data to JATOS by converting them into base64-encoded
+  text.
+tags:
+- jsPsych
+screenshot:
+  url: https://www.jatos.org/img/example-studies/Screenshot_clock_drawing.png
+  alt: Clock Drawing screenshot
+sourceUrl: https://github.com/JATOS/JATOS_examples
+license:
+  name: Apache 2.0
+  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE

@@ -1,0 +1,14 @@
+id: symbol-pair-matching-4
+title: Symbol Pair Matching
+description: Participants decide whether two shapes match across 12 randomized trials. The
+  study records accuracy and response time for each trial.
+authors:
+- name: JATOS
+license:
+  name: CC0-1.0
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/refs/heads/main/examples/symbol-pair-matching.jzip
+badges:
+- community
+tags:
+- visual matching
+- reaction time

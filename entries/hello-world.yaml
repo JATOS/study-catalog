@@ -1,0 +1,13 @@
+id: hello-world
+title: Hello World
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/hello_world.jzip
+badges:
+- example
+description: Everything starts with a Hello World!
+sourceUrl: https://github.com/JATOS/JATOS_examples
+license:
+  name: Apache 2.0
+  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
+listingContact:
+  provider: github
+  accountId: '8216070'

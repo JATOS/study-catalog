@@ -1,0 +1,17 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+type: object
+properties:
+  schemaVersion:
+    const: 1
+  studies:
+    type: array
+    items:
+      $ref: study-fields.schema.yaml
+      required:
+      - tags
+      - badges
+      unevaluatedProperties: false
+required:
+- schemaVersion
+- studies
+additionalProperties: false

@@ -1,0 +1,15 @@
+id: invaders-with-phaser
+title: Invaders Game
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/invaders_with_phaser.jzip
+badges:
+- example
+description: Classical arcade game. From Phaser's examples page.
+tags:
+- phaser.io
+screenshot:
+  url: https://www.jatos.org/img/example-studies/Screenshot_spaceInvaders.png
+  alt: Invaders Game screenshot
+sourceUrl: https://github.com/JATOS/JATOS_examples
+license:
+  name: Apache 2.0
+  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
