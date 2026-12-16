@@ -12,3 +12,5 @@ badges:
 tags:
 - visual matching
 - reaction time
+sourceUrl: https://github.com/JATOS/JATOS_examples/blob/main/examples/symbol-pair-matching.jzip
+minJatosVersion: 3.5.1

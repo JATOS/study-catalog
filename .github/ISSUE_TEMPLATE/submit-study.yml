@@ -73,7 +73,10 @@ body:
       label: Study version
       placeholder: "1.0"
   - type: input
-    id: jatos-versions
+    id: min-jatos-version
     attributes:
-      label: Tested with JATOS
-      description: List the JATOS versions you tested the submitted archive with.
+      label: Minimum JATOS version
+      description: Enter the earliest JATOS version required to run this study.
+      placeholder: "3.5.1"
+    validations:
+      required: true

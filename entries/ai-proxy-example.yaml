@@ -5,16 +5,17 @@ badges:
 - example
 description: Try OpenAI, Anthropic, Gemini, Mistral, and local Ollama models through JATOS’
   AI proxies, keeping API keys out of participant browsers and add further restrictions and
-  quotas. Requires JATOS 4.0 or newer.
+  quotas.
 tags:
 - AI Proxy
 screenshot:
   url: https://www.jatos.org/img/example-studies/ai_proxy_example.png
   alt: AI Proxy Example screenshot
-sourceUrl: https://github.com/JATOS/JATOS_examples
+sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/c45ec0f5-9291-49fc-8a6a-56e0fd2a92a0
 license:
   name: Apache 2.0
-  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
 listingContact:
   provider: email
   accountId: support@jatos.org
+minJatosVersion: 4.0.0

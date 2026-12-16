@@ -21,14 +21,13 @@ Use `publicationUrl` for the landing page of a paper or preprint and
 `downloadUrl` serves the study file itself.
 
 The seeded entries come from the JATOS Example Studies page. Some use legacy
-ZIP downloads or lack credited authors or descriptions. Community listings
+ZIP downloads or lack credited authors. Community listings
 require an author, description, license, and a JZIP download. The example
 listings show the Apache 2.0 license declared by JATOS_examples. Check bundled
 third-party materials for their own terms.
 
-Descriptions preserve the minimum requirements from the original footnotes.
-`testedWithJatos` records versions the archive was tested with.
-The asterisk has a legend entry on Example Studies, with no study marked by it.
+Every listing requires a description and a `minJatosVersion` string such as
+`3.5.1`. The catalog displays this minimum separately from the description.
 
 The Hello World source entry shows a GitHub listing contact and AI Proxy
 Example shows an email contact. The public feed omits both contacts. Review

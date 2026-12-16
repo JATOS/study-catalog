@@ -8,7 +8,8 @@ description: Chat that builds on top of Batch Chat and adds suports for Markdown
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_chat_with_emojis_and_markdown.png
   alt: Chat with Markdown and Emojis screenshot
-sourceUrl: https://github.com/JATOS/JATOS_examples
+sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/chat_assc23
 license:
   name: Apache 2.0
-  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
+minJatosVersion: 3.5.1

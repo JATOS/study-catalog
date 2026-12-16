@@ -4,7 +4,6 @@ downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/randomize
 badges:
 - community
 description: Randomly assigns participants to condition A or B, with two components per condition.
-  Requires JATOS 4.0 or newer.
 tags:
 - Batch session
 screenshot:
@@ -12,7 +11,8 @@ screenshot:
   alt: Randomize (Multi-component) Tasks Between Workers screenshot
 authors:
 - name: Craig Stark
-sourceUrl: https://github.com/JATOS/JATOS_examples
+sourceUrl: https://github.com/JATOS/JATOS_examples/blob/main/examples/randomize_task_order_between_workers.jzip
 license:
   name: Apache 2.0
-  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
+minJatosVersion: 3.5.1

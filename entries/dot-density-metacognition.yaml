@@ -6,7 +6,9 @@ badges:
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_dots_metacognition.png
   alt: Dot Densitity Metacognition screenshot
-sourceUrl: https://github.com/JATOS/JATOS_examples
+sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/dot-density-metacognition
 license:
   name: Apache 2.0
-  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
+minJatosVersion: 3.5.1
+description: Choose which display contains more dots, then rate your confidence in the decision.

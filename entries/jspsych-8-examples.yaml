@@ -3,10 +3,11 @@ title: jsPsych 8 Examples
 downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/jspsych_8_examples.jzip
 badges:
 - example
-description: 79 different demos/examples with jsPsych. Requires JATOS 3.5.1 or newer.
+description: 79 different demos/examples with jsPsych.
 tags:
 - jsPsych 8
-sourceUrl: https://github.com/JATOS/JATOS_examples
+sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/d5d60e31-db4a-4c0d-ba68-934b457ea74a
 license:
   name: Apache 2.0
-  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
+minJatosVersion: 3.10.1

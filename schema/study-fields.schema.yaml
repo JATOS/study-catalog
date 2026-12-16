@@ -88,16 +88,15 @@ properties:
   studyVersion:
     type: string
     pattern: ^[0-9]+\.[0-9]+$
-  testedWithJatos:
-    type: array
-    items:
-      type: string
-      pattern: ^[0-9]+\.[0-9]+(?:\.[0-9]+)?(?:[-+][0-9A-Za-z.+-]+)?$
-    uniqueItems: true
+  minJatosVersion:
+    type: string
+    pattern: ^[0-9]+[.][0-9]+[.][0-9]+$
 required:
 - id
 - title
 - downloadUrl
+- description
+- minJatosVersion
 if:
   not:
     required:
@@ -109,7 +108,6 @@ if:
 then:
   required:
   - authors
-  - description
   - license
   properties:
     downloadUrl:
