@@ -1,0 +1,15 @@
+id: self-regulation-survey
+title: Survey (Self Regulation)
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/self_regulation_survey.jzip
+badges:
+- example
+description: A standard questionnaire. Taken from expfactory.
+tags:
+- JQuery Form
+screenshot:
+  url: https://www.jatos.org/img/example-studies/Screenshot_selfRegulationSurvey.png
+  alt: Survey (Self Regulation) screenshot
+sourceUrl: https://github.com/JATOS/JATOS_examples
+license:
+  name: Apache 2.0
+  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE

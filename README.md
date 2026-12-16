@@ -1,6 +1,10 @@
 # JATOS Study Catalog
 
-Each file in `entries/` is the editable source for one listing. Run the feed
+Each `entries/<id>.yaml` file is the editable source for one listing.
+Quote numeric-looking IDs, version strings, and values such as 'yes' or 'no'
+so YAML reads them as strings. Use `>-` for folded descriptions or `|-` to
+preserve line breaks. The submission workflow writes YAML automatically.
+Run the feed
 generator with Python 3 and the dependencies in `requirements.txt`.
 
 ```bash
@@ -9,7 +13,7 @@ python3 build_feed.py
 ```
 
 The generated `studies.json` contains only public catalog fields. The
-`schema/` directory contains the source and feed JSON Schemas and their shared
+`schema/` directory contains the source and feed JSON Schemas written in YAML and their shared
 field definitions. Keep those three files together when using the schemas.
 
 Use `publicationUrl` for the landing page of a paper or preprint and

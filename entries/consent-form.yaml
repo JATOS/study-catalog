@@ -1,0 +1,13 @@
+id: consent-form
+title: Simple Consent Form
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/consent_form.jzip
+badges:
+- example
+description: Simple example of a consent form with text and buttons ‘I agree’ and ‘Cancel’.
+screenshot:
+  url: https://www.jatos.org/img/example-studies/Screenshot_consent_form.png
+  alt: Simple Consent Form screenshot
+sourceUrl: https://github.com/JATOS/JATOS_examples
+license:
+  name: Apache 2.0
+  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE

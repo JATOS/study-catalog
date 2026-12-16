@@ -1,0 +1,15 @@
+id: '2048'
+title: 2048 Game
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/2048.jzip
+badges:
+- example
+description: This addictive game is created by Gabriele Cirulli.
+screenshot:
+  url: https://www.jatos.org/img/example-studies/Screenshot_2048Game.png
+  alt: 2048 Game screenshot
+authors:
+- name: Gabriele Cirulli
+sourceUrl: https://github.com/JATOS/JATOS_examples
+license:
+  name: Apache 2.0
+  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE

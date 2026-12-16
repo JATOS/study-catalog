@@ -1,0 +1,15 @@
+id: deary-liewald-with-psytoolkit
+title: Deary-Liewald task with PsyToolkit
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/deary_liewald_with_psytoolkit.jzip
+badges:
+- example
+description: Taken from PsyToolkit's experiment library
+tags:
+- PsyToolkit
+screenshot:
+  url: https://www.jatos.org/img/example-studies/Screenshot_deary_liewald_with_psytoolkit.png
+  alt: Deary-Liewald task with PsyToolkit screenshot
+sourceUrl: https://github.com/JATOS/JATOS_examples
+license:
+  name: Apache 2.0
+  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE

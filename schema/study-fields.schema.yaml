@@ -1,0 +1,116 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+type: object
+properties:
+  id:
+    type: string
+    pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+  title:
+    type: string
+    pattern: \S
+  description:
+    type: string
+    pattern: \S
+  authors:
+    type: array
+    items:
+      type: object
+      properties:
+        name:
+          type: string
+          pattern: \S
+        url:
+          type: string
+          format: uri
+          pattern: ^https://[^/\s?#]
+      required:
+      - name
+      additionalProperties: false
+    uniqueItems: true
+    minItems: 1
+  license:
+    type: object
+    properties:
+      name:
+        type: string
+        pattern: \S
+      url:
+        type: string
+        format: uri
+        pattern: ^https://[^/\s?#]
+    required:
+    - name
+    additionalProperties: false
+  downloadUrl:
+    type: string
+    format: uri
+    pattern: ^https://[^/\s?#]
+  tags:
+    type: array
+    items:
+      type: string
+      pattern: \S
+    uniqueItems: true
+  badges:
+    type: array
+    items:
+      enum:
+      - example
+      - community
+    uniqueItems: true
+  screenshot:
+    type: object
+    properties:
+      url:
+        type: string
+        format: uri
+        pattern: ^https://[^/\s?#]
+      alt:
+        type: string
+        pattern: \S
+    required:
+    - url
+    - alt
+    additionalProperties: false
+  sourceUrl:
+    type: string
+    format: uri
+    pattern: ^https://[^/\s?#]
+  publicationUrl:
+    type: string
+    format: uri
+    pattern: ^https://[^/\s?#]
+    description: Landing page for the paper or preprint.
+  archiveUrl:
+    type: string
+    format: uri
+    pattern: ^https://[^/\s?#]
+    description: Landing page for the archived study materials.
+  studyVersion:
+    type: string
+    pattern: ^[0-9]+\.[0-9]+$
+  testedWithJatos:
+    type: array
+    items:
+      type: string
+      pattern: ^[0-9]+\.[0-9]+(?:\.[0-9]+)?(?:[-+][0-9A-Za-z.+-]+)?$
+    uniqueItems: true
+required:
+- id
+- title
+- downloadUrl
+if:
+  not:
+    required:
+    - badges
+    properties:
+      badges:
+        contains:
+          const: example
+then:
+  required:
+  - authors
+  - description
+  - license
+  properties:
+    downloadUrl:
+      pattern: \.jzip(?:[?#]|$)

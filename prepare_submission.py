@@ -8,7 +8,9 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
 
-from build_feed import ROOT, build_feed, read_json
+import yaml
+
+from build_feed import ROOT, build_feed, entry_paths, read_yaml
 
 
 HEADINGS = {
@@ -91,14 +93,13 @@ def split_list(value, separator=r'[,\n]+'):
 
 
 def add_entry(entry):
-    path = ROOT / 'entries' / f"{entry['id']}.json"
+    path = ROOT / 'entries' / f"{entry['id']}.yaml"
     key = download_key(entry['downloadUrl'])
-    for existing in sorted(path.parent.glob('*.json')):
-        if download_key(read_json(existing)['downloadUrl']) == key:
+    for existing in entry_paths():
+        if download_key(read_yaml(existing)['downloadUrl']) == key:
             raise ValueError(f'Download URL already listed in {existing.name}')
     with path.open('x', encoding='utf-8') as output:
-        json.dump(entry, output, ensure_ascii=False, indent=2)
-        output.write('\n')
+        yaml.safe_dump(entry, output, allow_unicode=True, sort_keys=False, width=88)
     try:
         with TemporaryDirectory() as directory:
             build_feed(Path(directory) / 'studies.json')
@@ -113,7 +114,7 @@ if __name__ == '__main__':
     parser.add_argument('event', type=Path)
     args = parser.parse_args()
     try:
-        issue = read_json(args.event)['issue']
+        issue = json.loads(args.event.read_text(encoding='utf-8'))['issue']
         path = add_entry(prepare(issue))
     except (ValueError, OSError) as exc:
         # Keep issue-controlled text out of runner workflow commands.

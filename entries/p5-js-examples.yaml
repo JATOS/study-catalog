@@ -1,0 +1,17 @@
+id: p5-js-examples
+title: p5.js 2D Graphics Showcase
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/p5.js_examples.jzip
+badges:
+- example
+description: p5.js is a graphics library to easily create 2D and 3D graphics without deeper
+  knowledge of how those graphics are rendered. Additionally one can add user interaction,
+  video, sound, or capture from the webcam or the mic. Have a look at their example section.
+tags:
+- p5.js
+screenshot:
+  url: https://www.jatos.org/img/example-studies/p5-js-screenshot5.gif
+  alt: p5.js 2D Graphics Showcase screenshot
+sourceUrl: https://github.com/JATOS/JATOS_examples
+license:
+  name: Apache 2.0
+  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE

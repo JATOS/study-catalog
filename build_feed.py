@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
+import yaml
 from jsonschema import Draft202012Validator, FormatChecker
 from referencing import Registry, Resource
 
@@ -14,8 +15,26 @@ ROOT = Path(__file__).resolve().parent
 SCHEMA_BASE = (ROOT / 'schema').as_uri() + '/'
 
 
-def read_json(path):
-    return json.loads(path.read_text(encoding='utf-8'))
+class CatalogLoader(yaml.SafeLoader):
+    def construct_mapping(self, node, deep=False):
+        mapping = super().construct_mapping(node, deep=deep)
+        if len(mapping) != len(node.value):
+            raise ValueError(f'Duplicate YAML key near line {node.start_mark.line + 1}')
+        return mapping
+
+
+def read_yaml(path):
+    try:
+        return yaml.load(path.read_text(encoding='utf-8'), Loader=CatalogLoader)
+    except (yaml.YAMLError, ValueError) as error:
+        raise ValueError(f'{path.name}: {error}') from error
+
+
+def entry_paths():
+    directory = ROOT / 'entries'
+    if any(directory.glob('*.json')):
+        raise ValueError('Convert remaining JSON entries to YAML before building')
+    return sorted(directory.glob('*.yaml'))
 
 
 def validate(validator, value, filename):
@@ -26,25 +45,25 @@ def validate(validator, value, filename):
 
 def build_feed(output):
     registry = Registry().with_resources(
-        (SCHEMA_BASE + path.name, Resource.from_contents(read_json(path)))
-        for path in (ROOT / 'schema').glob('*.json')
+        (SCHEMA_BASE + path.name, Resource.from_contents(read_yaml(path)))
+        for path in (ROOT / 'schema').glob('*.yaml')
     )
     checker = FormatChecker()
     source = Draft202012Validator(
-        {'$ref': SCHEMA_BASE + 'study-entry.schema.json'},
+        {'$ref': SCHEMA_BASE + 'study-entry.schema.yaml'},
         registry=registry,
         format_checker=checker,
     )
     public = Draft202012Validator(
-        {'$ref': SCHEMA_BASE + 'studies.schema.json'},
+        {'$ref': SCHEMA_BASE + 'studies.schema.yaml'},
         registry=registry,
         format_checker=checker,
     )
 
     studies = []
     ids = set()
-    for path in sorted((ROOT / 'entries').glob('*.json')):
-        study = read_json(path)
+    for path in entry_paths():
+        study = read_yaml(path)
         validate(source, study, path.name)
         study_id = study['id']
         if study_id in ids:

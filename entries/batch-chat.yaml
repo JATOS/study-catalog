@@ -1,0 +1,15 @@
+id: batch-chat
+title: Batch Chat
+downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/batch_chat.jzip
+badges:
+- example
+description: Let members of a batch talk to each other.
+tags:
+- Batch Session
+screenshot:
+  url: https://www.jatos.org/img/example-studies/Screenshot_chat.png
+  alt: Batch Chat screenshot
+sourceUrl: https://github.com/JATOS/JATOS_examples
+license:
+  name: Apache 2.0
+  url: https://github.com/JATOS/JATOS_examples/blob/main/LICENSE
