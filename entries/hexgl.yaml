@@ -6,7 +6,6 @@ badges:
 description: Futuristic racing game by Thibaut Despoulain. See Example Studies for the archive
   import instructions.
 tags:
-- HTML5
 - WebGL
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_hexgl.png

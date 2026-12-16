@@ -6,6 +6,9 @@ badges:
 description: Record audio and upload as a file to JATOS. Bases on web-dictaphone and uses
   getUserMedia and MediaRecorder API for recording audio snippets, and The Web Audio API for
   visualizations.
+tags:
+- Audio
+- Result files   
 screenshot:
   url: https://www.jatos.org/img/example-studies/audio-recording-example.png
   alt: Audio Recording screenshot

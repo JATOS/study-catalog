@@ -4,6 +4,8 @@ downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/prolific_
 badges:
 - example
 description: Example on how to redirect in the end of the study back to Prolific
+tags:
+- Prolific
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_consent_form.png
   alt: Prolific Example screenshot

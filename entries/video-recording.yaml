@@ -4,6 +4,9 @@ downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/video_rec
 badges:
 - example
 description: Record a video with the webcam and upload the data as a file to JATOS.
+tags:
+- Video
+- Result files
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_video-recording.png
   alt: Video Recording screenshot

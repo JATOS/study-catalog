@@ -5,8 +5,9 @@ badges:
 - example
 description: Play around with JATOS' groups, group session and batch session
 tags:
-- Group
-- and Batch session
+- Group study
+- Group session
+- Batch session
 screenshot:
   url: https://www.jatos.org/img/example-studies/GroupBatchTest.png
   alt: Group & Batch Test screenshot
