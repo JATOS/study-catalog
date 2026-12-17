@@ -1,6 +1,8 @@
 id: ouvrai-vr-demo
 title: VR Target Touch (Ouvrai)
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/ouvrai_vr_demo.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/ouvrai_vr_demo.jzip
 badges:
 - example
 description: 'Ouvrai Example: touch three targets with a VR controller, or try the mouse preview

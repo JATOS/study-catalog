@@ -1,6 +1,8 @@
 id: data-visualization-example
 title: Plot Data
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/data_visualization_-_example.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/data_visualization_-_example.jzip
 badges:
 - example
 description: 'A slightly different use for JATOS: as a regular server to display an HTML page

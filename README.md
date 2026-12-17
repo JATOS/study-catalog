@@ -9,6 +9,7 @@ generator with Python 3 and the dependencies in `requirements.txt`.
 
 ```bash
 python3 -m pip install -r requirements.txt
+python3 -m unittest
 python3 build_feed.py
 ```
 
@@ -16,18 +17,50 @@ The generated `studies.json` contains only public catalog fields. The
 `schema/` directory contains the source and feed JSON Schemas written in YAML and their shared
 field definitions. Keep those three files together when using the schemas.
 
-Use `publicationUrl` for the landing page of a paper or preprint and
-`archiveUrl` for the record of archived study materials. Both are optional.
-`downloadUrl` serves the study file itself.
+## Study distribution and versions
 
-The seeded entries come from the JATOS Example Studies page. Some use legacy
-ZIP downloads or lack credited authors. Community listings
-require an author, description, license, and a JZIP download. The example
-listings show the Apache 2.0 license declared by JATOS_examples. Check bundled
+Feed schema version 2 replaces `downloadUrl` with a required `distribution`.
+Choose one of these formats for each listing.
+
+```yaml
+distribution:
+  type: archive
+  url: https://example.org/stroop.jzip
+```
+
+```yaml
+distribution:
+  type: git
+  url: https://github.com/example/stroop
+  ref: v1.0
+```
+
+Use a public HTTPS URL that works without credentials. For Git, use the
+repository URL accepted by JATOS **Clone from Git**. Omit `ref` for the
+default branch or specify a branch or tag. Prefer a release tag for a
+specific version. Commit IDs are unsupported. The submission workflow
+treats different refs of the same repository as separate distributions.
+
+Every listing needs a description. Community listings also require authors,
+a license and either an importable Git repository or a direct JZIP download.
+Some seeded examples use legacy ZIP files or lack credited authors. They
+list the Apache 2.0 license declared by JATOS_examples. Check bundled
 third-party materials for their own terms.
 
-Every listing requires a description and a `minJatosVersion` string such as
-`3.5.1`. The catalog displays this minimum separately from the description.
+Both JATOS versions are optional. Omit unknown values.
+
+```yaml
+minJatosVersion: "3.6.1"
+testedWithJatosVersion: "3.10.1"
+```
+
+`minJatosVersion` is the earliest required version. `testedWithJatosVersion`
+records a successful test and does not imply a minimum. The study's own
+release number belongs in `studyVersion`.
+
+Use `sourceUrl` for a source code page, `publicationUrl` for a paper or
+preprint and `archiveUrl` for a record of archived study materials. These
+optional links are independent of the import URL.
 
 The Hello World source entry shows a GitHub listing contact and AI Proxy
 Example shows an email contact. The public feed omits both contacts. Review
@@ -38,9 +71,9 @@ edit and removal requests before accepting changes to listings.
 Use the [catalog issue forms](https://github.com/JATOS/study-catalog/issues/new/choose).
 New-study issues trigger a workflow that validates the submitted metadata and
 opens a pull request. A maintainer reviews the metadata and checks that the
-archive downloads and imports into JATOS before merging. Changes to existing
+study imports into JATOS without credentials before merging. Changes to existing
 listings are handled by maintainers. Confirm the requester's authority
-before replacing an archive or removing a listing. Source entries may record an
+before replacing a distribution or removing a listing. Source entries may record an
 optional listing contact.
 
 ## Publishing

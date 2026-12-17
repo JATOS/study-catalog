@@ -1,6 +1,8 @@
 id: results-as-csv-example
 title: Results in CSV
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/results_as_csv_example.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/results_as_csv_example.jzip
 badges:
 - example
 description: Simple example of how to store results in CSV format.

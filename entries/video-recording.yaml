@@ -1,6 +1,8 @@
 id: video-recording
 title: Video Recording
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/video_recording.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/video_recording.jzip
 badges:
 - example
 description: Record a video with the webcam and upload the data as a file to JATOS.

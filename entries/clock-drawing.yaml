@@ -1,6 +1,8 @@
 id: clock-drawing
 title: Clock Drawing
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/clock_drawing.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/clock_drawing.jzip
 badges:
 - example
 description: Submit images as result data to JATOS by converting them into base64-encoded

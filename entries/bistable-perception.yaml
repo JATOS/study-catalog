@@ -1,6 +1,8 @@
 id: bistable-perception
 title: Bistable Perception
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/bistable_perception.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/bistable_perception.jzip
 badges:
 - example
 screenshot:

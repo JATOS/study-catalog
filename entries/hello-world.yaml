@@ -1,6 +1,8 @@
 id: hello-world
 title: Hello World
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/hello_world.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/hello_world.jzip
 badges:
 - example
 description: Everything starts with a Hello World!

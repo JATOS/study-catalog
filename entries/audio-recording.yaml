@@ -1,6 +1,8 @@
 id: audio-recording
 title: Audio Recording
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/audio_recording.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/audio_recording.jzip
 badges:
 - example
 description: Record audio and upload as a file to JATOS. Bases on web-dictaphone and uses

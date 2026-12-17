@@ -1,12 +1,12 @@
 name: Publish a study
-description: List a downloadable study in the JATOS Study Catalog.
+description: List a study in the JATOS Study Catalog.
 title: "Study submission: "
 body:
   - type: markdown
     attributes:
-      value: This submission is public. Share a study archive that you are authorized to distribute and that contains no participant data or credentials.
+      value: This submission is public. Share a study that you are authorized to distribute and that contains no participant data or credentials.
   - type: input
-    id: title
+    id: study-title
     attributes:
       label: Study title
     validations:
@@ -32,13 +32,27 @@ body:
       description: Include an SPDX identifier or a link to the license terms.
     validations:
       required: true
-  - type: input
-    id: download
+  - type: dropdown
+    id: distribution
     attributes:
-      label: JZIP download URL
-      description: Use a public HTTPS link that downloads the .jzip file.
+      label: Distribution
+      options:
+        - Archive
+        - Git
     validations:
       required: true
+  - type: input
+    id: distribution-url
+    attributes:
+      label: Distribution URL
+      description: Public HTTPS link to the .jzip file or a repository that JATOS can clone without credentials.
+    validations:
+      required: true
+  - type: input
+    id: git-ref
+    attributes:
+      label: Git branch or tag
+      description: For Git only. Prefer a release tag, or leave empty for the default branch.
   - type: input
     id: tags
     attributes:
@@ -78,5 +92,9 @@ body:
       label: Minimum JATOS version
       description: Enter the earliest JATOS version required to run this study.
       placeholder: "3.5.1"
-    validations:
-      required: true
+  - type: input
+    id: tested-with-jatos-version
+    attributes:
+      label: Tested with JATOS version
+      description: Enter the JATOS version you used to test the study.
+      placeholder: "3.10.1"

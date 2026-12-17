@@ -1,6 +1,8 @@
 id: survey-js-ui-example
 title: Demographic and Survey Questions
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/survey.js_ui_example.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/survey.js_ui_example.jzip
 badges:
 - example
 description: SurveyJS is an easy to use library with a great online interface to create surveys

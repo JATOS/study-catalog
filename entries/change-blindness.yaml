@@ -1,6 +1,8 @@
 id: change-blindness
 title: Change Blindness
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/change_blindness.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/change_blindness.jzip
 badges:
 - example
 screenshot:

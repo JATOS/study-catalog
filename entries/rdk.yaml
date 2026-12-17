@@ -1,6 +1,8 @@
 id: rdk
 title: Random Dot Kinematogram
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/rdk.zip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/rdk.zip
 badges:
 - example
 description: A random dot kinematogram (RDK) for online visual psychophysics and the use in

@@ -1,6 +1,8 @@
 id: group-chat
 title: Group Chat
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/group_chat.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/group_chat.jzip
 badges:
 - example
 description: Let members of a group talk to each other.

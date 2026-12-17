@@ -1,6 +1,8 @@
 id: batch-chat
 title: Batch Chat
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/batch_chat.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/batch_chat.jzip
 badges:
 - example
 description: Let members of a batch talk to each other.

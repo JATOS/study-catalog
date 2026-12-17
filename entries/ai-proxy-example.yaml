@@ -1,6 +1,8 @@
 id: ai-proxy-example
 title: AI Proxy Example
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/ai_proxy_example.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/ai_proxy_example.jzip
 badges:
 - example
 description: Try OpenAI, Anthropic, Gemini, Mistral, and local Ollama models through JATOS’

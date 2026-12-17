@@ -1,6 +1,8 @@
 id: intro-with-google-slides
 title: Instructions with Google Slides
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/intro_with_google_slides.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/intro_with_google_slides.jzip
 badges:
 - example
 description: Use Google Slides to make an quick, easy and versatile instruction page. Might

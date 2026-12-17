@@ -77,7 +77,7 @@ def build_feed(output):
         study.setdefault('badges', [])
         studies.append(study)
 
-    feed = {'schemaVersion': 1, 'studies': studies}
+    feed = {'schemaVersion': 2, 'studies': studies}
     validate(public, feed, 'studies.json')
     output.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(

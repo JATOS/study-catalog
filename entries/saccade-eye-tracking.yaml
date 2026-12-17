@@ -1,6 +1,8 @@
 id: saccade-eye-tracking
 title: Webcam Eye Tracking with SaccadeJS
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/saccade_eye_tracking.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/saccade_eye_tracking.jzip
 badges:
 - example
 description: Webcam-based eye tracking with calibration, validation, live gaze visualization

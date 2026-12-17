@@ -1,6 +1,8 @@
 id: jspsych-simple-reaction-time-task-with-resume-on-reload
 title: Simple Reaction Time Task with Resume on Reload
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/jspsych_simple_reaction_time_task_with_resume_on_reload.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/jspsych_simple_reaction_time_task_with_resume_on_reload.jzip
 badges:
 - example
 description: Go/NoGo task that continues the experiment where it was left after a reload in

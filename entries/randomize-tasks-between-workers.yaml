@@ -1,6 +1,8 @@
 id: randomize-tasks-between-workers
 title: Randomize Tasks Between Workers
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/randomize_tasks_between_workers.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/randomize_tasks_between_workers.jzip
 badges:
 - example
 description: Template to randomly assign participants to conditions A, B, or C (with fixed

@@ -1,6 +1,8 @@
 id: drawing-and-upload
 title: Drawing
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/drawing_and_upload.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/drawing_and_upload.jzip
 badges:
 - example
 description: Simple drawing app that lets you upload the image to JATOS.

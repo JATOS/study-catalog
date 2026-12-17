@@ -40,10 +40,32 @@ properties:
     required:
     - name
     additionalProperties: false
-  downloadUrl:
-    type: string
-    format: uri
-    pattern: ^https://[^/\s?#]
+  distribution:
+    type: object
+    required: [type, url]
+    additionalProperties: false
+    properties:
+      type:
+        enum: [archive, git]
+      url:
+        type: string
+        format: uri
+        pattern: '^https://[^/@?#\s]+/[^#\s]+$'
+      ref:
+        type: string
+        description: Git branch or tag. Omit to use the default branch.
+        maxLength: 255
+        # Match JATOS branch/tag restrictions, including raw commit IDs.
+        pattern: '^[^\x00-\x20\x7f~^:?*\[\\]+$'
+        not:
+          pattern: '^(-|/|@$|[a-fA-F0-9]{40}$|[a-fA-F0-9]{64}$)|[/.]$|\.\.|@\{|//|(^|/)\.|\.lock(/|$)'
+    if:
+      properties:
+        type:
+          const: archive
+    then:
+      properties:
+        ref: false
   tags:
     type: array
     items:
@@ -89,14 +111,18 @@ properties:
     type: string
     pattern: ^[0-9]+\.[0-9]+$
   minJatosVersion:
+    $ref: '#/$defs/jatosVersion'
+  testedWithJatosVersion:
+    $ref: '#/$defs/jatosVersion'
+$defs:
+  jatosVersion:
     type: string
     pattern: ^[0-9]+[.][0-9]+[.][0-9]+$
 required:
 - id
 - title
-- downloadUrl
+- distribution
 - description
-- minJatosVersion
 if:
   not:
     required:
@@ -110,5 +136,12 @@ then:
   - authors
   - license
   properties:
-    downloadUrl:
-      pattern: \.jzip(?:[?#]|$)
+    distribution:
+      if:
+        properties:
+          type:
+            const: archive
+      then:
+        properties:
+          url:
+            pattern: '^[^?]+\.jzip(?:\?|$)'

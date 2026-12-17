@@ -1,6 +1,8 @@
 id: lexical-decision-using-jspsych
 title: Lexical Decision
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/lexical_decision_(using_jspsych).zip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/lexical_decision_(using_jspsych).zip
 badges:
 - example
 description: Participants classify whether a string of letters is a word or a nonword. From

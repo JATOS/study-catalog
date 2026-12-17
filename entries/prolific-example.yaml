@@ -1,6 +1,8 @@
 id: prolific-example
 title: Prolific Example
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/prolific_example.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/prolific_example.jzip
 badges:
 - example
 description: Example on how to redirect in the end of the study back to Prolific

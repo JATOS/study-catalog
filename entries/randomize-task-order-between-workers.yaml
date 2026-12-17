@@ -1,6 +1,8 @@
 id: randomize-task-order-between-workers
 title: Randomize (Multi-component) Tasks Between Workers
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/randomize_task_order_between_workers.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/randomize_task_order_between_workers.jzip
 badges:
 - community
 description: Randomly assigns participants to condition A or B, with two components per condition.

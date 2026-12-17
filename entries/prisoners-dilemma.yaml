@@ -1,6 +1,8 @@
 id: prisoners-dilemma
 title: Prisoner's Dilemma
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/prisoners_dilemma.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/prisoners_dilemma.jzip
 badges:
 - example
 description: Game in which two workers interact with each other in the same study run.

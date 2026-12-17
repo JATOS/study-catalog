@@ -6,7 +6,9 @@ authors:
 - name: JATOS
 license:
   name: CC0-1.0
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/refs/heads/main/examples/symbol-pair-matching.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/refs/heads/main/examples/symbol-pair-matching.jzip
 badges:
 - community
 sourceUrl: https://github.com/JATOS/JATOS_examples/blob/main/examples/symbol-pair-matching.jzip

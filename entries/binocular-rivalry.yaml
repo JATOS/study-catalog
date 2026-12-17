@@ -1,6 +1,8 @@
 id: binocular-rivalry
 title: Binocular Rivalry
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/binocular_rivalry.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/binocular_rivalry.jzip
 badges:
 - example
 description: Using Gabor patches to demonstrate binocular rivalry with a Google Cardboard

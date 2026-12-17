@@ -15,9 +15,10 @@ from build_feed import ROOT, build_feed, entry_paths, read_yaml
 
 HEADINGS = {
     'Study title', 'Authors', 'Short description', 'License',
-    'JZIP download URL', 'Tags', 'Source URL', 'Publication URL',
+    'Distribution', 'Distribution URL', 'Git branch or tag',
+    'Tags', 'Source URL', 'Publication URL',
     'Archive URL', 'Screenshot URL', 'Screenshot description',
-    'Study version', 'Minimum JATOS version',
+    'Study version', 'Minimum JATOS version', 'Tested with JATOS version',
 }
 
 
@@ -34,8 +35,12 @@ def parse_fields(body):
     return fields
 
 
-def download_key(url):
-    parts = urlsplit(url)
+def distribution_key(distribution):
+    parts = urlsplit(distribution['url'])
+    if distribution['type'] == 'git':
+        path = parts.path.rstrip('/').removesuffix('.git')
+        return 'git', parts.netloc.lower(), path, distribution.get('ref')
+
     # GitHub offers several URL spellings for the same branch file.
     path = parts.path
     host = parts.netloc.lower()
@@ -54,8 +59,8 @@ def prepare(issue):
     number = issue['number']
     if type(number) is not int or number < 1:
         raise ValueError('Invalid issue number')
-    required = ('Study title', 'Authors', 'Short description', 'License', 'JZIP download URL',
-                'Minimum JATOS version')
+    required = ('Study title', 'Authors', 'Short description', 'License',
+                'Distribution', 'Distribution URL')
     missing = [field for field in required if field not in fields]
     if missing:
         raise ValueError('Missing form fields: ' + ', '.join(missing))
@@ -67,11 +72,17 @@ def prepare(issue):
         'description': fields['Short description'],
         'authors': [{'name': name} for name in split_list(fields['Authors'])],
         'license': {'name': fields['License']},
-        'downloadUrl': fields['JZIP download URL'],
+        'distribution': {
+            'type': fields['Distribution'].lower(),
+            'url': fields['Distribution URL'],
+        },
         'badges': ['community'],
-        'minJatosVersion': fields['Minimum JATOS version'],
     }
+    if 'Git branch or tag' in fields:
+        entry['distribution']['ref'] = fields['Git branch or tag']
     for field, key in {
+        'Minimum JATOS version': 'minJatosVersion',
+        'Tested with JATOS version': 'testedWithJatosVersion',
         'Source URL': 'sourceUrl', 'Publication URL': 'publicationUrl',
         'Archive URL': 'archiveUrl', 'Study version': 'studyVersion',
     }.items():
@@ -94,10 +105,10 @@ def split_list(value, separator=r'[,\n]+'):
 
 def add_entry(entry):
     path = ROOT / 'entries' / f"{entry['id']}.yaml"
-    key = download_key(entry['downloadUrl'])
+    key = distribution_key(entry['distribution'])
     for existing in entry_paths():
-        if download_key(read_yaml(existing)['downloadUrl']) == key:
-            raise ValueError(f'Download URL already listed in {existing.name}')
+        if distribution_key(read_yaml(existing)['distribution']) == key:
+            raise ValueError(f'Distribution already listed in {existing.name}')
     with path.open('x', encoding='utf-8') as output:
         yaml.safe_dump(entry, output, allow_unicode=True, sort_keys=False, width=88)
     try:

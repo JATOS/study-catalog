@@ -1,5 +1,5 @@
 name: Edit or remove a listing
-description: Request a listing change or report a broken download.
+description: Request a listing change or report a broken study link.
 title: "Listing request: "
 body:
   - type: dropdown
@@ -9,7 +9,7 @@ body:
       options:
         - Edit a listing
         - Remove a listing
-        - Report a broken download
+        - Report a broken study link
     validations:
       required: true
   - type: input

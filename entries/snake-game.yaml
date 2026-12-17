@@ -1,6 +1,8 @@
 id: snake-game
 title: Snake Game
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/snake_game.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/snake_game.jzip
 badges:
 - example
 description: Multiplayer real-time snake game.

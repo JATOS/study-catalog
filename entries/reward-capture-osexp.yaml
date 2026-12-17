@@ -1,6 +1,8 @@
 id: reward-capture-osexp
 title: Attentional Capture
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/reward_capture.osexp.zip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/reward_capture.osexp.zip
 badges:
 - example
 description: Standard task to show how to use OSWeb with JATOS. See Example Studies for the

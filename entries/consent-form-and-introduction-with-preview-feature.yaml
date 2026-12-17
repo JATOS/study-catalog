@@ -1,6 +1,8 @@
 id: consent-form-and-introduction-with-preview-feature
 title: Introduction and Consent with Preview Feature
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/consent_form_and_introduction_with_preview_feature.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/consent_form_and_introduction_with_preview_feature.jzip
 badges:
 - example
 description: This mobile-friendly example just has an introduction component that includes

@@ -1,6 +1,8 @@
 id: stroop-psychopy
 title: Stroop (PsychoPy)
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/stroop_(psychopy).jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/stroop_(psychopy).jzip
 badges:
 - example
 description: Stroop task.

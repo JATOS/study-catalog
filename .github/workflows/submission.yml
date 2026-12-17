@@ -75,4 +75,4 @@ jobs:
           fi
           gh pr create --base "$BASE_BRANCH" --head "$branch" \
             --title "Add catalog submission #$ISSUE_NUMBER" \
-            --body "$(printf 'Closes #%s\n\nReview the listing metadata and verify that the archive downloads and imports into JATOS before merging.' "$ISSUE_NUMBER")"
+            --body "$(printf 'Closes #%s\n\nReview the listing metadata and verify that the archive or Git repository imports into JATOS without credentials before merging.' "$ISSUE_NUMBER")"

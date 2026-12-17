@@ -1,6 +1,8 @@
 id: self-regulation-survey
 title: Survey (Self Regulation)
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/self_regulation_survey.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/self_regulation_survey.jzip
 badges:
 - example
 description: A standard questionnaire. Taken from The Experiment Factory.

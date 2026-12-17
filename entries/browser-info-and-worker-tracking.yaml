@@ -1,6 +1,8 @@
 id: browser-info-and-worker-tracking
 title: Browser Information and Worker Tracking
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/browser_info_and_worker_tracking.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/browser_info_and_worker_tracking.jzip
 badges:
 - example
 description: Gets information about the participants browser, computer and location

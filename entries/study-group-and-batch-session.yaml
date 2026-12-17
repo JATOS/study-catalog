@@ -1,6 +1,8 @@
 id: study-group-and-batch-session
 title: Study, Group, and Batch Session
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/study__group__and_batch_session.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/study__group__and_batch_session.jzip
 badges:
 - example
 description: See JATOS’ three different session types in action.

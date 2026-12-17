@@ -1,6 +1,8 @@
 id: p5-js-examples
 title: p5.js 2D Graphics Showcase
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/p5.js_examples.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/p5.js_examples.jzip
 badges:
 - example
 description: p5.js is a graphics library to easily create 2D and 3D graphics without deeper

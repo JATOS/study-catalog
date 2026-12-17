@@ -1,6 +1,8 @@
 id: video-example-study
 title: Video
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/video_example_study.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/video_example_study.jzip
 badges:
 - example
 description: Shows how to embed a video with HTML 5 by using the browsers video player, YouTube,

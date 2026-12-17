@@ -1,6 +1,8 @@
 id: dot-density-metacognition
 title: Dot Densitity Metacognition
-downloadUrl: https://github.com/JATOS/JATOS_examples/raw/main/examples/dot_density_metacognition.jzip
+distribution:
+  type: archive
+  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/dot_density_metacognition.jzip
 badges:
 - example
 screenshot:
