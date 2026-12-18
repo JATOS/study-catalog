@@ -1,12 +1,12 @@
 id: hello-world
 title: Hello World
 distribution:
-  type: archive
-  url: https://github.com/JATOS/JATOS_examples/raw/main/examples/hello_world.jzip
+  type: git
+  url: https://github.com/JATOS/study-hello-world.git
 badges:
 - example
 description: Everything starts with a Hello World!
-sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/hello_world
+sourceUrl: https://github.com/JATOS/study-hello-world
 license:
   name: Apache 2.0
   url: https://www.apache.org/licenses/LICENSE-2.0.txt
