@@ -1,0 +1,12 @@
+id: binocular-rivalry-8
+title: Binocular Rivalry
+description: Test 1234568
+authors:
+- name: Kristian Lange
+license:
+  name: MIT
+distribution:
+  type: git
+  url: https://github.com/kristian-lange/binocular_rivalry.git
+badges:
+- community
