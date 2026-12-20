@@ -32,22 +32,19 @@ body:
       description: Include an SPDX identifier or a link to the license terms.
     validations:
       required: true
-  - type: dropdown
-    id: distribution
+  - type: markdown
     attributes:
-      label: Distribution
-      options:
-        - Archive
-        - Git
-    validations:
-      required: true
+      value: "**Fill in exactly one of the following two URLs.** Leave the other field empty."
   - type: input
-    id: distribution-url
+    id: study-archive-url
     attributes:
-      label: Distribution URL
-      description: Public HTTPS link to the .jzip file or a repository that JATOS can clone without credentials.
-    validations:
-      required: true
+      label: Study archive URL
+      description: Public HTTPS link that directly downloads a JATOS study archive.
+  - type: input
+    id: git-repository-url
+    attributes:
+      label: Git repository URL
+      description: Public HTTPS repository URL that JATOS can clone without credentials.
   - type: input
     id: git-ref
     attributes:
@@ -71,7 +68,7 @@ body:
     id: archive
     attributes:
       label: Archive URL
-      description: Link to the record for the archived study materials, if available.
+      description: Optional link to a record of archived study materials. Use Study archive URL above for the direct download.
   - type: input
     id: screenshot
     attributes:

@@ -18,11 +18,11 @@ class CatalogTest(unittest.TestCase):
         for module in (build_feed, submission):
             self.enterContext(patch.object(module, 'ROOT', self.root))
 
-    def submit(self, kind, url, **extra):
+    def submit(self, *, archive='_No response_', git='_No response_', **extra):
         fields = {
             'Study title': 'Example', 'Authors': 'Author', 'License': 'MIT',
-            'Short description': 'A test study', 'Distribution': kind,
-            'Distribution URL': url, **extra,
+            'Short description': 'A test study',
+            'Study archive URL': archive, 'Git repository URL': git, **extra,
         }
         body = '\n'.join(f'### {key}\n\n{value}\n' for key, value in fields.items())
         entry = submission.prepare({'number': 1, 'body': body})
@@ -35,14 +35,42 @@ class CatalogTest(unittest.TestCase):
 
     def test_archive_without_versions(self):
         url = 'https://example.org/task.jzip'
-        study = self.submit('Archive', url, **{'Minimum JATOS version': '_No response_'})
+        study = self.submit(archive=url, **{'Minimum JATOS version': '_No response_'})
         self.assertEqual(study['distribution'], {'type': 'archive', 'url': url})
         self.assertNotIn('minJatosVersion', study)
         self.assertNotIn('testedWithJatosVersion', study)
 
+    def test_archive_preserves_query_parameters(self):
+        url = 'https://example.org/task.jzip?download=1&version=2'
+        study = self.submit(archive=url)
+        self.assertEqual(study['distribution'], {'type': 'archive', 'url': url})
+
+    def test_legacy_archive(self):
+        url = 'https://example.org/task.zip'
+        self.assertEqual(self.submit(archive=url)['distribution'], {'type': 'archive', 'url': url})
+
+    def test_custom_archive_suffix(self):
+        url = 'https://example.org/task.custom'
+        self.assertEqual(self.submit(archive=url)['distribution'], {'type': 'archive', 'url': url})
+
+    def test_extensionless_download_and_separate_archive_record(self):
+        url = 'https://example.org/download?id=123'
+        record = 'https://example.org/record'
+        study = self.submit(archive=url, **{'Archive URL': record})
+        self.assertEqual(study['distribution'], {'type': 'archive', 'url': url})
+        self.assertEqual(study['archiveUrl'], record)
+
+    def test_exactly_one_distribution_url_required(self):
+        for fields in [{}, {'archive': '  ', 'git': ''}, {'Archive URL': 'https://example.org/record'},
+                       {'archive': 'https://example.org/task.zip', 'git': 'https://example.org/task'}]:
+            with self.subTest(fields=fields):
+                with self.assertRaisesRegex(ValueError, 'exactly one'):
+                    self.submit(**fields)
+                self.assertEqual(build_feed.entry_paths(), [])
+
     def test_git_tag_and_versions(self):
         url = 'https://example.org/task.git'
-        study = self.submit('Git', url, **{
+        study = self.submit(git=url, **{
             'Git branch or tag': 'v1', 'Minimum JATOS version': '3.6.1',
             'Tested with JATOS version': '3.10.1',
         })
@@ -50,27 +78,26 @@ class CatalogTest(unittest.TestCase):
         self.assertEqual(study['minJatosVersion'], '3.6.1')
         self.assertEqual(study['testedWithJatosVersion'], '3.10.1')
         with self.assertRaisesRegex(ValueError, 'already listed'):
-            self.submit('Git', 'https://example.org/task', **{'Git branch or tag': 'v1'})
+            self.submit(git='https://example.org/task', **{'Git branch or tag': 'v1'})
 
     def test_git_default_branch_with_only_tested_version(self):
-        study = self.submit('Git', 'https://example.org/task',
+        study = self.submit(git='https://example.org/task',
                             **{'Tested with JATOS version': '3.10.1'})
-        self.assertNotIn('ref', study['distribution'])
+        self.assertEqual(study['distribution'], {'type': 'git', 'url': 'https://example.org/task'})
         self.assertNotIn('minJatosVersion', study)
         self.assertEqual(study['testedWithJatosVersion'], '3.10.1')
 
     def test_invalid_submissions_leave_no_entry(self):
-        for kind, url, extra in [
-            ('Archive', 'https://example.org/task.zip', {}),
-            ('Archive', 'https://example.org/task.jzip', {'Git branch or tag': 'main'}),
-            ('Git', 'http://example.org/task', {}),
-            ('Git', 'https://user@example.org/task', {}),
-            ('Git', 'https://example.org/task', {'Tested with JATOS version': '3.1'}),
-            ('Git', 'https://example.org/task', {'Git branch or tag': 'a' * 40}),
-            ('Git', 'https://example.org/task', {'Git branch or tag': 'main~1'}),
-            ('Other', 'https://example.org/task', {}),
+        for fields in [
+            {'archive': 'https://example.org/task.jzip', 'Git branch or tag': 'main'},
+            {'archive': 'http://example.org/task.zip'},
+            {'git': 'http://example.org/task'},
+            {'git': 'https://user@example.org/task'},
+            {'git': 'https://example.org/task', 'Tested with JATOS version': '3.1'},
+            {'git': 'https://example.org/task', 'Git branch or tag': 'a' * 40},
+            {'git': 'https://example.org/task', 'Git branch or tag': 'main~1'},
         ]:
-            with self.subTest(kind=kind, url=url, extra=extra):
+            with self.subTest(fields=fields):
                 with self.assertRaises(ValueError):
-                    self.submit(kind, url, **extra)
+                    self.submit(**fields)
                 self.assertEqual(build_feed.entry_paths(), [])

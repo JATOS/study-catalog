@@ -15,7 +15,7 @@ from build_feed import ROOT, build_feed, entry_paths, read_yaml
 
 HEADINGS = {
     'Study title', 'Authors', 'Short description', 'License',
-    'Distribution', 'Distribution URL', 'Git branch or tag',
+    'Study archive URL', 'Git repository URL', 'Git branch or tag',
     'Tags', 'Source URL', 'Publication URL',
     'Archive URL', 'Screenshot URL', 'Screenshot description',
     'Study version', 'Minimum JATOS version', 'Tested with JATOS version',
@@ -59,11 +59,17 @@ def prepare(issue):
     number = issue['number']
     if type(number) is not int or number < 1:
         raise ValueError('Invalid issue number')
-    required = ('Study title', 'Authors', 'Short description', 'License',
-                'Distribution', 'Distribution URL')
+    required = ('Study title', 'Authors', 'Short description', 'License')
     missing = [field for field in required if field not in fields]
     if missing:
         raise ValueError('Missing form fields: ' + ', '.join(missing))
+
+    archive = fields.get('Study archive URL')
+    repository = fields.get('Git repository URL')
+    if bool(archive) == bool(repository):
+        raise ValueError('Provide exactly one of Study archive URL or Git repository URL.')
+    if archive and 'Git branch or tag' in fields:
+        raise ValueError('Git branch or tag requires a Git repository URL.')
 
     slug = re.sub(r'[^a-z0-9]+', '-', fields['Study title'].lower())[:64].strip('-')
     entry = {
@@ -73,8 +79,8 @@ def prepare(issue):
         'authors': [{'name': name} for name in split_list(fields['Authors'])],
         'license': {'name': fields['License']},
         'distribution': {
-            'type': fields['Distribution'].lower(),
-            'url': fields['Distribution URL'],
+            'type': 'archive' if archive else 'git',
+            'url': archive or repository,
         },
         'badges': ['community'],
     }

@@ -42,7 +42,7 @@ specific version. Commit IDs are unsupported. The submission workflow
 treats different refs of the same repository as separate distributions.
 
 Every listing needs a description. Community listings also require authors,
-a license and either an importable Git repository or a direct JZIP download.
+a license and either an importable Git repository or a direct study archive download.
 Some seeded examples use legacy ZIP files or lack credited authors. They
 list the Apache 2.0 license declared by JATOS_examples. Check bundled
 third-party materials for their own terms.
@@ -69,6 +69,13 @@ edit and removal requests before accepting changes to listings.
 ## Submitting or changing a listing
 
 Use the [catalog issue forms](https://github.com/JATOS/study-catalog/issues/new/choose).
+Fill in exactly one of **Study archive URL** and **Git repository URL**.
+Use a direct public HTTPS download for a study archive. Any suffix (including
+`.jzip` and `.zip`) or an extensionless download URL works. For Git, use the
+public HTTPS repository URL with or without a `.git` suffix. Only Git
+submissions can specify a branch or tag. The optional **Archive URL** links
+to a record of archived materials and does not count as a download URL.
+
 New-study issues trigger a workflow that validates the submitted metadata and
 opens a pull request. A maintainer reviews the metadata and checks that the
 study imports into JATOS without credentials before merging. Changes to existing
