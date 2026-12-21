@@ -75,6 +75,10 @@ def build_feed(output):
         study.pop('listingContact', None)
         study.setdefault('tags', [])
         study.setdefault('badges', [])
+        distribution = study['distribution']
+        if distribution['type'] == 'git' and 'sourceUrl' not in study:
+            # Derive the browser link without changing the URL used for cloning.
+            study['sourceUrl'] = distribution['url'].rstrip('/').removesuffix('.git')
         studies.append(study)
 
     feed = {'schemaVersion': 2, 'studies': studies}

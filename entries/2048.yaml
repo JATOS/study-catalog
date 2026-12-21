@@ -8,7 +8,6 @@ badges:
 description: This addictive game is created by Gabriele Cirulli.
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_2048Game.png
-  alt: 2048 Game screenshot
 authors:
 - name: Gabriele Cirulli
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/2048

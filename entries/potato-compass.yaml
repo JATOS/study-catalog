@@ -10,7 +10,6 @@ tags:
 - interact.js
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_potatoCompass.png
-  alt: Potato Compass screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/potatoCompass
 license:
   name: Apache 2.0

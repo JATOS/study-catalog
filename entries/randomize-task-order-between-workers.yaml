@@ -10,7 +10,6 @@ tags:
 - Batch session
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_randomization_between_workers.png
-  alt: Randomize (Multi-component) Tasks Between Workers screenshot
 authors:
 - name: Craig Stark
 sourceUrl: https://github.com/JATOS/JATOS_examples/blob/main/examples/randomize_task_order_between_workers.jzip

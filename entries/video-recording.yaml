@@ -11,7 +11,6 @@ tags:
 - Result files
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_video-recording.png
-  alt: Video Recording screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/video-recording
 license:
   name: Apache 2.0

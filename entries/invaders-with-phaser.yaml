@@ -10,6 +10,5 @@ tags:
 - phaser.io
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_spaceInvaders.png
-  alt: Invaders Game screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/invaders_game
 minJatosVersion: 3.5.1

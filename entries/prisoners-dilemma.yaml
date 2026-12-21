@@ -11,7 +11,6 @@ tags:
 - Group Direct Messaging
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_prisonersDilemma.png
-  alt: Prisoner's Dilemma screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/prisoners_dilemma
 license:
   name: Apache 2.0

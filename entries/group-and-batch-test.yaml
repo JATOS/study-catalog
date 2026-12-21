@@ -12,7 +12,6 @@ tags:
 - Batch session
 screenshot:
   url: https://www.jatos.org/img/example-studies/GroupBatchTest.png
-  alt: Group & Batch Test screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/group_and_batch_test
 license:
   name: Apache 2.0

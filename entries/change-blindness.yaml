@@ -7,7 +7,6 @@ badges:
 - example
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_change_blindness.png
-  alt: Change Blindness screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/changeBlindness
 license:
   name: Apache 2.0

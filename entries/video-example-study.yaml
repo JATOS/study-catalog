@@ -9,7 +9,6 @@ description: Shows how to embed a video with HTML 5 by using the browsers video 
   or the video.js JavaScript library.
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_videoExample2.png
-  alt: Video screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/video_example_study
 license:
   name: Apache 2.0

@@ -10,7 +10,6 @@ tags:
 - Expfactory
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_selfRegulationSurvey.png
-  alt: Survey (Self Regulation) screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/self_regulation_survey
 license:
   name: Apache 2.0

@@ -8,7 +8,6 @@ badges:
 description: Simple drawing app that lets you upload the image to JATOS.
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_drawing-upload.png
-  alt: Drawing screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/drawing
 license:
   name: Apache 2.0

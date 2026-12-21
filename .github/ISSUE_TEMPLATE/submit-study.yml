@@ -1,4 +1,4 @@
-name: Publish a study
+name: Submit to Study Catalog
 description: List a study in the JATOS Study Catalog.
 title: "Study submission: "
 body:
@@ -15,7 +15,8 @@ body:
     id: authors
     attributes:
       label: Authors
-      description: Enter the people, teams, or organizations to credit.
+      description: List the people, teams or organizations who created the study and should receive credit. Separate multiple authors with commas.
+      placeholder: "Separate names with commas"
     validations:
       required: true
   - type: textarea
@@ -29,7 +30,8 @@ body:
     id: license
     attributes:
       label: License
-      description: Include an SPDX identifier or a link to the license terms.
+      description: Explain how others may use, modify and share your study. Enter a link to the license terms or an SPDX identifier, a standard short name for a license, such as MIT, Apache-2.0 or CC-BY-4.0.
+      placeholder: "SPDX identifier or license URL"
     validations:
       required: true
   - type: markdown
@@ -39,59 +41,60 @@ body:
     id: study-archive-url
     attributes:
       label: Study archive URL
-      description: Public HTTPS link that directly downloads a JATOS study archive.
+      description: Host the archive publicly, for example on Zenodo, OSF or GitHub Releases. Enter the direct HTTPS download link.
+      placeholder: "https://example.org/study.jzip"
   - type: input
     id: git-repository-url
     attributes:
       label: Git repository URL
-      description: Public HTTPS repository URL that JATOS can clone without credentials.
+      description: Use a public HTTPS repository that JATOS can clone without credentials. The repository must contain a .jas file at its root. Only files already pushed to Git will be available.
+      placeholder: "https://github.com/example/study"
   - type: input
     id: git-ref
     attributes:
       label: Git branch or tag
-      description: For Git only. Prefer a release tag, or leave empty for the default branch.
+      description: For Git only. Leave empty for the default branch. Prefer a release tag so others can import the version you tested.
+      placeholder: "Default branch"
   - type: input
     id: tags
     attributes:
       label: Tags
-      placeholder: "jsPsych, reaction time"
+      description: Tags help others find your study. Use keywords for the tools, topics or tasks it involves, such as jsPsych, reaction time or Stroop task. Separate tags with commas.
   - type: input
     id: source
     attributes:
-      label: Source URL
+      label: Source code URL
+      description: Link to a page where others can browse the study’s source code, such as a Git repository. For Git studies, leave this blank to use the repository URL.
   - type: input
     id: publication
     attributes:
       label: Publication URL
-      description: Link to the paper or preprint, if available.
+      description: Link to a paper or preprint describing the study.
   - type: input
     id: archive
     attributes:
-      label: Archive URL
-      description: Optional link to a record of archived study materials. Use Study archive URL above for the direct download.
+      label: Archived materials URL
+      description: Link to a page on Zenodo, OSF or a similar service where people can find a preserved copy of the study or supplementary materials. JATOS does not download files from this link during import.
+      placeholder: "https://zenodo.org/records/1234567"
   - type: input
     id: screenshot
     attributes:
       label: Screenshot URL
-  - type: input
-    id: screenshot-alt
-    attributes:
-      label: Screenshot description
-      description: Briefly describe what the image shows if you provide a screenshot.
+      description: Direct HTTPS link to a public image showing the study.
   - type: input
     id: study-version
     attributes:
       label: Study version
-      placeholder: "1.0"
+      description: The release number you assigned to this study, for example 1.2. Leave blank if you do not version your study.
   - type: input
     id: min-jatos-version
     attributes:
       label: Minimum JATOS version
-      description: Enter the earliest JATOS version required to run this study.
-      placeholder: "3.5.1"
+      description: The earliest JATOS version required to run this study, for example 3.6.1. Leave blank if you are unsure.
+      placeholder: "3.6.1"
   - type: input
-    id: tested-with-jatos-version
+    id: tested-with-jatos-versions
     attributes:
-      label: Tested with JATOS version
-      description: Enter the JATOS version you used to test the study.
-      placeholder: "3.10.1"
+      label: Tested with JATOS versions
+      description: List the JATOS versions on which you successfully tested this study, separated by commas, for example 3.10.1, 3.12.0.
+      placeholder: "3.10.1, 3.12.0"

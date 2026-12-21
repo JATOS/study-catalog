@@ -11,7 +11,6 @@ tags:
 - SurveyJS
 screenshot:
   url: https://www.jatos.org/img/example-studies/survey-js-screenshot.png
-  alt: Demographic and Survey Questions screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/survey-js
 license:
   name: Apache 2.0

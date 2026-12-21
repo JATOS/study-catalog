@@ -10,7 +10,6 @@ tags:
 - PsyToolkit
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_deary_liewald_with_psytoolkit.png
-  alt: Deary-Liewald task with PsyToolkit screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/deary_liewald_with_psytoolkit
 license:
   name: Apache 2.0

@@ -12,7 +12,6 @@ tags:
 - OSWeb
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_osweb_lexical_decision.png
-  alt: Lexical Decision screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/44e1ea0b7487cbd5f278fb2f361f12ad
 license:
   name: Apache 2.0

@@ -11,7 +11,6 @@ tags:
 - Batch session
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_randomization_between_workers.png
-  alt: Randomize Tasks Between Workers screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/randomize_between_workers
 license:
   name: Apache 2.0

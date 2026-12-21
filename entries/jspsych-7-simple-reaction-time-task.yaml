@@ -10,7 +10,6 @@ tags:
 - jsPsych 7
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_gonogo.png
-  alt: Simple Reaction Time Task screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/jspsych_7_simple_reaction_time_task
 license:
   name: Apache 2.0

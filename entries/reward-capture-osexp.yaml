@@ -12,7 +12,6 @@ tags:
 - OSWeb
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_osweb_reward_capture.png
-  alt: Attentional Capture screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/ccbea0eb0e0a54f55badacac81073fa8
 license:
   name: Apache 2.0

@@ -13,7 +13,6 @@ tags:
 - Result files   
 screenshot:
   url: https://www.jatos.org/img/example-studies/audio-recording-example.png
-  alt: Audio Recording screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/audio-recording-example
 license:
   name: Apache 2.0

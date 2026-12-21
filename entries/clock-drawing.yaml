@@ -11,7 +11,6 @@ tags:
 - jsPsych
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_clock_drawing.png
-  alt: Clock Drawing screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/clock_drawing
 license:
   name: Apache 2.0

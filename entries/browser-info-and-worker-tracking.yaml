@@ -8,7 +8,6 @@ badges:
 description: Gets information about the participants browser, computer and location
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_browser_worker_info.png
-  alt: Browser Information and Worker Tracking screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/browser_info_and_worker_tracking
 license:
   name: Apache 2.0

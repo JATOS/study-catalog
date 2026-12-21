@@ -11,7 +11,6 @@ tags:
 - Google Slides
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_intro_slides.png
-  alt: Instructions with Google Slides screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/intro_with_slides
 license:
   name: Apache 2.0

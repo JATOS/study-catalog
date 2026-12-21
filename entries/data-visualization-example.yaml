@@ -11,7 +11,6 @@ tags:
 - Highcharts
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_dataDisplay_scatter.png
-  alt: Plot Data screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/DataHistogram_example
 license:
   name: Apache 2.0

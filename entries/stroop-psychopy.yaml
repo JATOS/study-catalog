@@ -10,7 +10,6 @@ tags:
 - PsychoPy
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_stroop_psychopy.png
-  alt: Stroop (PsychoPy) screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/stroop_psychopy
 license:
   name: Apache 2.0

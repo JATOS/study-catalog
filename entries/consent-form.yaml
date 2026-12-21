@@ -9,7 +9,6 @@ badges:
 description: Simple example of a consent form with text and buttons ‘I agree’ and ‘I disagree’.
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_consent_form.png
-  alt: Simple Consent Form screenshot
 sourceUrl: https://github.com/JATOS/study-consent-form
 license:
   name: Apache 2.0

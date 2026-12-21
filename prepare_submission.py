@@ -16,9 +16,9 @@ from build_feed import ROOT, build_feed, entry_paths, read_yaml
 HEADINGS = {
     'Study title', 'Authors', 'Short description', 'License',
     'Study archive URL', 'Git repository URL', 'Git branch or tag',
-    'Tags', 'Source URL', 'Publication URL',
-    'Archive URL', 'Screenshot URL', 'Screenshot description',
-    'Study version', 'Minimum JATOS version', 'Tested with JATOS version',
+    'Tags', 'Source code URL', 'Publication URL',
+    'Archived materials URL', 'Screenshot URL',
+    'Study version', 'Minimum JATOS version', 'Tested with JATOS versions',
 }
 
 
@@ -88,20 +88,17 @@ def prepare(issue):
         entry['distribution']['ref'] = fields['Git branch or tag']
     for field, key in {
         'Minimum JATOS version': 'minJatosVersion',
-        'Tested with JATOS version': 'testedWithJatosVersion',
-        'Source URL': 'sourceUrl', 'Publication URL': 'publicationUrl',
-        'Archive URL': 'archiveUrl', 'Study version': 'studyVersion',
+        'Source code URL': 'sourceUrl', 'Publication URL': 'publicationUrl',
+        'Archived materials URL': 'archiveUrl', 'Study version': 'studyVersion',
     }.items():
         if field in fields:
             entry[key] = fields[field]
+    if 'Tested with JATOS versions' in fields:
+        entry['testedWithJatosVersions'] = split_list(fields['Tested with JATOS versions'])
     if 'Tags' in fields:
         entry['tags'] = split_list(fields['Tags'])
-    if 'Screenshot URL' in fields or 'Screenshot description' in fields:
-        if not {'Screenshot URL', 'Screenshot description'} <= fields.keys():
-            raise ValueError('Provide both a screenshot URL and a screenshot description')
-        entry['screenshot'] = {
-            'url': fields['Screenshot URL'], 'alt': fields['Screenshot description'],
-        }
+    if 'Screenshot URL' in fields:
+        entry['screenshot'] = {'url': fields['Screenshot URL']}
     return entry
 
 

@@ -13,7 +13,6 @@ tags:
 - Batch session
 screenshot:
   url: https://www.jatos.org/img/example-studies/ChatExample_4.png
-  alt: Study, Group, and Batch Session screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/study_group_batch_session
 license:
   name: Apache 2.0

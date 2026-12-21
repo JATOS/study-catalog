@@ -7,7 +7,6 @@ badges:
 - example
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_bistable.png
-  alt: Bistable Perception screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/bistablePerception
 license:
   name: Apache 2.0

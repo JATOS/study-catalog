@@ -47,20 +47,23 @@ Some seeded examples use legacy ZIP files or lack credited authors. They
 list the Apache 2.0 license declared by JATOS_examples. Check bundled
 third-party materials for their own terms.
 
-Both JATOS versions are optional. Omit unknown values.
+Both JATOS version fields are optional. Omit unknown values.
 
 ```yaml
 minJatosVersion: "3.6.1"
-testedWithJatosVersion: "3.10.1"
+testedWithJatosVersions: ["3.10.1", "3.12.0"]
 ```
 
-`minJatosVersion` is the earliest required version. `testedWithJatosVersion`
-records a successful test and does not imply a minimum. The study's own
+`minJatosVersion` is the earliest required version. `testedWithJatosVersions`
+lists the versions tested successfully. Enter them separated by commas in the
+submission form. They do not determine compatibility. The study's own
 release number belongs in `studyVersion`.
 
 Use `sourceUrl` for a source code page, `publicationUrl` for a paper or
 preprint and `archiveUrl` for a record of archived study materials. These
-optional links are independent of the import URL.
+optional links are independent of the import URL. For Git studies without
+a `sourceUrl`, the feed uses the repository URL without a trailing slash
+or `.git` suffix. The clone URL stays unchanged.
 
 The Hello World source entry shows a GitHub listing contact and AI Proxy
 Example shows an email contact. The public feed omits both contacts. Review

@@ -10,7 +10,6 @@ tags:
 - Batch Session
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_chat.png
-  alt: Batch Chat screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/batch_chat
 license:
   name: Apache 2.0

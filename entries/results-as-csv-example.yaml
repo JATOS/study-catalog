@@ -8,7 +8,6 @@ badges:
 description: Simple example of how to store results in CSV format.
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_csv_example.png
-  alt: Results in CSV screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/csv_example
 license:
   name: Apache 2.0

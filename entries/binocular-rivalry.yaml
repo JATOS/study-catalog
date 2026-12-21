@@ -8,7 +8,6 @@ badges:
 description: Using Gabor patches to demonstrate binocular rivalry with a Google Cardboard
 screenshot:
   url: https://www.jatos.org/img/example-studies/Screenshot_binocular_rivalry.png
-  alt: Binocular Rivalry screenshot
 sourceUrl: https://github.com/JATOS/JATOS_examples/tree/main/study_assets_root/binocular-rivalry
 license:
   name: Apache 2.0
