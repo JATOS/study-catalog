@@ -114,8 +114,16 @@ class CatalogTest(unittest.TestCase):
         study = self.submit(archive='https://example.org/task.zip', **{'Source code URL': source})
         self.assertEqual(study['sourceUrl'], source)
 
+    def test_description_at_limit(self):
+        description = 'a' * 500
+        study = self.submit(git='https://example.org/task', **{'Short description': description})
+        self.assertEqual(study['description'], description)
+
     def test_invalid_submissions_leave_no_entry(self):
         for fields in [
+            {'git': 'https://example.org/task', 'Short description': 'a' * 501},
+            {'git': 'https://example.org/task', 'Study version': '1.2.3'},
+            {'archive': 'https://example.org/task.zip#download'},
             {'archive': 'https://example.org/task.jzip', 'Git branch or tag': 'main'},
             {'archive': 'http://example.org/task.zip'},
             {'git': 'https://example.org/task', 'Screenshot URL': 'http://example.org/task.png'},

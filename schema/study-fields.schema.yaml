@@ -9,6 +9,7 @@ properties:
     pattern: \S
   description:
     type: string
+    maxLength: 500
     pattern: \S
   authors:
     type: array
