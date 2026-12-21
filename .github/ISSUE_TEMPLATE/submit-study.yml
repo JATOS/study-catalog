@@ -27,6 +27,11 @@ body:
     validations:
       required: true
   - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: Tags help others find your study. Use keywords for the tools, topics or tasks it involves, such as jsPsych, reaction time or Stroop task. Separate tags with commas.
+  - type: input
     id: license
     attributes:
       label: License
@@ -55,11 +60,6 @@ body:
       label: Git branch or tag
       description: For Git only. Leave empty for the default branch. Prefer a release tag so others can import the version you tested.
       placeholder: "Default branch"
-  - type: input
-    id: tags
-    attributes:
-      label: Tags
-      description: Tags help others find your study. Use keywords for the tools, topics or tasks it involves, such as jsPsych, reaction time or Stroop task. Separate tags with commas.
   - type: input
     id: source
     attributes:
