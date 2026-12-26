@@ -1,0 +1,19 @@
+id: n-back
+title: N-Back Task
+description: Compare each letter with the one N positions earlier. This keyboard task includes a 2-back demo, practice feedback, unscored warm-up letters and configurable memory load, match frequency and timing.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [jsPsych 8, Working memory, Cognitive psychology, Executive function]
+studyVersion: "0.1"
+testedWithJatosVersions: ["3.11.3", "4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/n-back/N-Back.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.1/n-back
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/n-back/screenshot.png
+publicationUrl: https://doi.org/10.1037/h0043688
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

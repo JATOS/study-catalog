@@ -1,0 +1,19 @@
+id: flanker
+title: Eriksen Flanker Task
+description: Respond to the middle arrow while ignoring the surrounding arrows. Includes practice feedback, balanced congruent and incongruent trials, editable key and timing settings, and a lab.js Builder project.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [lab.js, Attention, Cognitive psychology, Executive function]
+studyVersion: "0.1"
+testedWithJatosVersions: ["3.11.3", "4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/flanker/Flanker.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.1/flanker
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/flanker/screenshot.png
+publicationUrl: https://doi.org/10.3758/BF03203267
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

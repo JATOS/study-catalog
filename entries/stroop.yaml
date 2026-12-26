@@ -1,0 +1,19 @@
+id: stroop
+title: Stroop Task
+description: Identify the ink color while ignoring the word. This keyboard task includes practice feedback, congruent and incongruent color words, neutral strings, and configurable demo and research profiles.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [jsPsych 8, Attention, Cognitive psychology, Executive function]
+studyVersion: "0.1"
+testedWithJatosVersions: ["3.11.3", "4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/stroop/Stroop.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.1/stroop
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/stroop/screenshot.png
+publicationUrl: https://doi.org/10.1037/h0054651
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
