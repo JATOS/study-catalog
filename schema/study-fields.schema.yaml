@@ -54,12 +54,12 @@ properties:
         pattern: '^https://[^/@?#\s]+/[^#\s]+$'
       ref:
         type: string
-        description: Git branch or tag. Omit to use the default branch.
+        description: Exactly 40 hexadecimal characters select a commit. Other refs select branches or tags. Omit for the default branch.
         maxLength: 255
-        # Match JATOS branch/tag restrictions, including raw commit IDs.
+        # Git reserves the all-zero object ID.
         pattern: '^[^\x00-\x20\x7f~^:?*\[\\]+$'
         not:
-          pattern: '^(-|/|@$|[a-fA-F0-9]{40}$|[a-fA-F0-9]{64}$)|[/.]$|\.\.|@\{|//|(^|/)\.|\.lock(/|$)'
+          pattern: '^(-|/|@$|0{40}$)|[/.]$|\.\.|@\{|//|(^|/)\.|\.lock(/|$)'
     if:
       properties:
         type:

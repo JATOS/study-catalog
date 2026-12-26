@@ -37,9 +37,32 @@ distribution:
 
 Use a public HTTPS URL that works without credentials. For Git, use the
 repository URL accepted by JATOS **Clone from Git**. Omit `ref` for the
-default branch or specify a branch or tag. Prefer a release tag for a
-specific version. Commit IDs are unsupported. The submission workflow
-treats different refs of the same repository as separate distributions.
+default branch or specify a branch, tag or full 40-character commit SHA.
+For community studies, prefer a commit SHA so imports use the revision reviewed
+by the maintainers even if a branch or tag moves. Copy the full SHA from the
+repository or run `git rev-parse HEAD` after pushing your changes.
+
+```yaml
+distribution:
+  type: git
+  url: https://github.com/example/stroop
+  ref: "0123456789abcdef0123456789abcdef01234567"
+```
+
+Replace the example SHA with a public commit. Keep the quotes, especially for
+numeric IDs. A pin fixes the revision but cannot guarantee its availability.
+If the server refuses the commit, import fails. Older clients that reject SHA
+refs may skip the listing. Catalog imports remain independent copies.
+
+Only exactly 40 hexadecimal characters select a commit. Git reserves the all-zero
+ID. Names such as `"2026"` and `"deadbeef"` select branches or tags. JATOS never
+expands commit prefixes. If a branch or tag itself consists of 40 hexadecimal
+characters, use `refs/heads/<name>` or `refs/tags/<name>` to select it explicitly.
+Revision expressions such as `HEAD~1` are unsupported.
+
+The submission workflow distinguishes revisions of one repository and treats
+upper- and lowercase spellings of a commit SHA as the same revision.
+To update a pinned listing, request an edit with the new full SHA for review.
 
 Every listing needs a description. Community listings also require authors,
 a license and either an importable Git repository or a direct study archive download.
@@ -76,7 +99,7 @@ Fill in exactly one of **Study archive URL** and **Git repository URL**.
 Use a direct public HTTPS download for a study archive. Any suffix (including
 `.jzip` and `.zip`) or an extensionless download URL works. For Git, use the
 public HTTPS repository URL with or without a `.git` suffix. Only Git
-submissions can specify a branch or tag. The optional **Archive URL** links
+submissions can specify a branch, tag or commit SHA. The optional **Archive URL** links
 to a record of archived materials and does not count as a download URL.
 
 New-study issues trigger a workflow that validates the submitted metadata and

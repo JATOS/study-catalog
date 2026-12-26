@@ -15,7 +15,7 @@ from build_feed import ROOT, build_feed, entry_paths, read_yaml
 
 HEADINGS = {
     'Study title', 'Authors', 'Short description', 'License',
-    'Study archive URL', 'Git repository URL', 'Git branch or tag',
+    'Study archive URL', 'Git repository URL', 'Git branch, tag or commit SHA',
     'Tags', 'Source code URL', 'Publication URL',
     'Archived materials URL', 'Screenshot URL',
     'Study version', 'Minimum JATOS version', 'Tested with JATOS versions',
@@ -23,10 +23,13 @@ HEADINGS = {
 
 
 def parse_fields(body):
-    pattern = r'^### (' + '|'.join(map(re.escape, sorted(HEADINGS))) + r')[ \t]*$'
+    pattern = r'^### (' + '|'.join(map(re.escape, sorted(HEADINGS | {'Git branch or tag'}))) + r')[ \t]*$'
     chunks = re.split(pattern, body.replace('\r\n', '\n'), flags=re.MULTILINE)
     fields = {}
     for heading, value in zip(chunks[1::2], chunks[2::2]):
+        # Older issues used the original label. Never silently drop their selected revision.
+        if heading == 'Git branch or tag':
+            heading = 'Git branch, tag or commit SHA'
         if heading in fields:
             raise ValueError(f'Duplicate form field: {heading}')
         value = value.strip()
@@ -39,7 +42,10 @@ def distribution_key(distribution):
     parts = urlsplit(distribution['url'])
     if distribution['type'] == 'git':
         path = parts.path.rstrip('/').removesuffix('.git')
-        return 'git', parts.netloc.lower(), path, distribution.get('ref')
+        ref = distribution.get('ref')
+        if isinstance(ref, str) and re.fullmatch(r'[a-fA-F0-9]{40}', ref):
+            ref = ref.lower()
+        return 'git', parts.netloc.lower(), path, ref
 
     # GitHub offers several URL spellings for the same branch file.
     path = parts.path
@@ -68,8 +74,9 @@ def prepare(issue):
     repository = fields.get('Git repository URL')
     if bool(archive) == bool(repository):
         raise ValueError('Provide exactly one of Study archive URL or Git repository URL.')
-    if archive and 'Git branch or tag' in fields:
-        raise ValueError('Git branch or tag requires a Git repository URL.')
+    ref = fields.get('Git branch, tag or commit SHA')
+    if archive and ref:
+        raise ValueError('A Git revision requires a Git repository URL.')
 
     slug = re.sub(r'[^a-z0-9]+', '-', fields['Study title'].lower())[:64].strip('-')
     entry = {
@@ -84,8 +91,8 @@ def prepare(issue):
         },
         'badges': ['community'],
     }
-    if 'Git branch or tag' in fields:
-        entry['distribution']['ref'] = fields['Git branch or tag']
+    if ref:
+        entry['distribution']['ref'] = ref
     for field, key in {
         'Minimum JATOS version': 'minJatosVersion',
         'Source code URL': 'sourceUrl', 'Publication URL': 'publicationUrl',

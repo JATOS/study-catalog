@@ -96,6 +96,28 @@ class CatalogTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'already listed'):
             self.submit(git='https://example.org/task', **{'Git branch or tag': 'v1'})
 
+    def test_hexadecimal_names_keep_their_spelling_and_case(self):
+        for ref in ('2026', 'deadBEEF', 'a' * 39, 'a' * 41, 'a' * 64, 'refs/heads/' + 'a' * 40):
+            with self.subTest(ref=ref):
+                study = self.submit(git='https://example.org/study', **{'Git branch, tag or commit SHA': ref})
+                self.assertEqual(study['distribution']['ref'], ref)
+                self.assertEqual(submission.distribution_key(study['distribution'])[-1], ref)
+                build_feed.entry_paths()[0].unlink()
+
+    def test_git_commit_pin_round_trip_and_duplicate(self):
+        url = 'https://example.org/study.git'
+        pin = '0123456789abcdef' * 2 + 'abcdef12'
+        study = self.submit(git=url, **{'Git branch, tag or commit SHA': pin})
+        self.assertEqual(study['distribution'], {'type': 'git', 'url': url, 'ref': pin})
+        with self.assertRaisesRegex(ValueError, 'already listed'):
+            self.submit(git=url, **{'Git branch, tag or commit SHA': pin.upper()})
+
+    def test_git_revision_cannot_be_submitted_twice(self):
+        with self.assertRaisesRegex(ValueError, 'Duplicate'):
+            self.submit(git='https://example.org/study', **{
+                'Git branch or tag': 'main', 'Git branch, tag or commit SHA': 'a' * 40,
+            })
+
     def test_git_default_branch_with_only_tested_version(self):
         study = self.submit(git='https://example.org/task',
                             **{'Tested with JATOS versions': '3.10.1'})
@@ -130,7 +152,7 @@ class CatalogTest(unittest.TestCase):
             {'git': 'http://example.org/task'},
             {'git': 'https://user@example.org/task'},
             {'git': 'https://example.org/task', 'Tested with JATOS versions': '3.10.1, 3.1'},
-            {'git': 'https://example.org/task', 'Git branch or tag': 'a' * 40},
+            {'git': 'https://example.org/task', 'Git branch, tag or commit SHA': '0' * 40},
             {'git': 'https://example.org/task', 'Git branch or tag': 'main~1'},
         ]:
             with self.subTest(fields=fields):
