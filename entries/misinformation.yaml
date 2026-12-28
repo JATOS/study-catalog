@@ -1,0 +1,20 @@
+id: misinformation
+title: Misinformation and Social Networks
+description: Four readers share or skip fictional local news. Follow how true and false stories spread through a ring or fully connected network, with optional share counts and fact-checks.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Social influence, Social networks, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/misinformation/Misinformation.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/misinformation
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/misinformation/screenshot.png
+publicationUrl: https://doi.org/10.1038/s41586-021-03344-2
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

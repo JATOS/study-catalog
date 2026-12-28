@@ -1,0 +1,20 @@
+id: real-time-coordination
+title: Real-Time Coordination and Collective Intelligence
+description: Four people guide a shared token through a maze in real time. Each controls one direction. Compare routes, blocked moves and completion times with and without a visible trail.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Coordination, Collective intelligence, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/real-time-coordination/Real-Time-Coordination.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/real-time-coordination
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/real-time-coordination/screenshot.png
+publicationUrl: https://doi.org/10.1126/science.1193147
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

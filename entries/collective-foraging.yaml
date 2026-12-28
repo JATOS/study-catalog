@@ -1,0 +1,20 @@
+id: collective-foraging
+title: Collective Foraging
+description: Search for hidden berry patches alongside other players. Compare search strategies with and without visible teammates.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Open groups, Collective behavior, Social learning, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/collective-foraging/Collective-Foraging.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/collective-foraging
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/collective-foraging/screenshot.png
+publicationUrl: https://escholarship.org/uc/item/1rs98130
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

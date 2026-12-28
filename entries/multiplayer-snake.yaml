@@ -1,0 +1,19 @@
+id: multiplayer-snake
+title: Multiplayer Snake
+description: Join a live game with up to four players. Collect stars to compete for the highest score or work together toward a team target. Players can enter and leave during play.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Open groups, Competition, Cooperation, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/multiplayer-snake/Multiplayer-Snake.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/multiplayer-snake
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/multiplayer-snake/screenshot.png
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

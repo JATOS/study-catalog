@@ -1,0 +1,20 @@
+id: ultimatum-game
+title: Ultimatum Game
+description: One participant proposes a split of a point budget. The other accepts it or rejects it for zero points each. Try a single decision or alternate roles across rounds with the same partner.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Game theory, Decision making, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/ultimatum-game/Ultimatum-Game.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/ultimatum-game
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/ultimatum-game/screenshot.png
+publicationUrl: https://doi.org/10.1016/0167-2681(82)90011-7
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

@@ -1,0 +1,19 @@
+id: emergency-evacuation
+title: Emergency Evacuation
+description: Choose an exit under time pressure. Up to four players navigate queues and a blocked route with unequal information.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Open groups, Collective behavior, Decision making, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/emergency-evacuation/Emergency-Evacuation.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/emergency-evacuation
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/emergency-evacuation/screenshot.png
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

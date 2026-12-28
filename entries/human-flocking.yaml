@@ -1,0 +1,20 @@
+id: human-flocking
+title: Human Flocking
+description: Steer a flock toward shared destinations. Only selected players see the target, so the group must coordinate through movement.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Open groups, Collective behavior, Leadership, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/human-flocking/Human-Flocking.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/human-flocking
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/human-flocking/screenshot.png
+publicationUrl: https://doi.org/10.1038/nature03236
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

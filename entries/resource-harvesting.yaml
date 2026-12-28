@@ -1,0 +1,19 @@
+id: resource-harvesting
+title: Resource Harvesting
+description: Steer a fishing boat on a shared lake. Up to four players balance personal earnings against the risk of exhausting a renewable resource.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Open groups, Common pool resources, Sustainability, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/resource-harvesting/Resource-Harvesting.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/resource-harvesting
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/resource-harvesting/screenshot.png
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

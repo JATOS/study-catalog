@@ -1,0 +1,20 @@
+id: repeated-prisoners-dilemma
+title: Repeated Prisoner’s Dilemma
+description: Two players decide independently whether to cooperate or defect. After both choose, a payoff table highlights the result. Play once or repeat with the same partner.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Game theory, Decision making, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/repeated-prisoners-dilemma/Repeated-Prisoners-Dilemma.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/repeated-prisoners-dilemma
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/repeated-prisoners-dilemma/screenshot.png
+publicationUrl: https://doi.org/10.1126/science.7466396
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

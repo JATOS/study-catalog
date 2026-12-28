@@ -1,0 +1,20 @@
+id: beauty-contest-game
+title: Beauty Contest Game
+description: Four people each choose a number. The closest guess to two thirds of the group average wins. Play once or see how guesses change over repeated rounds.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Group study, Game theory, Decision making, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/beauty-contest-game/Beauty-Contest-Game.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/beauty-contest-game
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/beauty-contest-game/screenshot.png
+publicationUrl: https://www.jstor.org/stable/2950991
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
