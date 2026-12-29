@@ -10,10 +10,10 @@ minJatosVersion: "4.0.0"
 testedWithJatosVersions: ["4.0.0"]
 distribution:
   type: archive
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/collective-risk/Collective-Risk.jzip
-sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2/collective-risk
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2.1/collective-risk/Collective-Risk.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2.1/collective-risk
 screenshot:
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2/collective-risk/screenshot.png
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2.1/collective-risk/screenshot.png
 publicationUrl: https://doi.org/10.1073/pnas.0709546105
 license:
   name: Apache 2.0
