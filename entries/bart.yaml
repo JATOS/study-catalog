@@ -9,10 +9,10 @@ studyVersion: "0.1"
 testedWithJatosVersions: ["3.11.3", "4.0.0"]
 distribution:
   type: archive
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/bart/BART.jzip
-sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.1/bart
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/bart/BART.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/bart
 screenshot:
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/bart/screenshot.png
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/bart/screenshot.png
 publicationUrl: https://pubmed.ncbi.nlm.nih.gov/12075692/
 license:
   name: Apache 2.0

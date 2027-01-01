@@ -9,10 +9,10 @@ studyVersion: "0.1"
 testedWithJatosVersions: ["3.11.3", "4.0.0"]
 distribution:
   type: archive
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/digit-span/Digit-Span.jzip
-sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.1/digit-span
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/digit-span/Digit-Span.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/digit-span
 screenshot:
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/digit-span/screenshot.png
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/digit-span/screenshot.png
 publicationUrl: https://doi.org/10.1093/mind/os-12.45.75
 license:
   name: Apache 2.0

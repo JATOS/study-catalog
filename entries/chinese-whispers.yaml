@@ -1,0 +1,19 @@
+id: chinese-whispers
+title: Chinese Whispers
+description: Redraw a picture from memory and pass it to the next participant through the Batch Session. Follow how the drawing changes over separate runs.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Memory, Drawing, Serial reproduction, Batch Session, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/chinese-whispers/Chinese-Whispers.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/chinese-whispers
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/chinese-whispers/screenshot.png
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

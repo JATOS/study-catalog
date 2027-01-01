@@ -10,10 +10,10 @@ minJatosVersion: "4.0.0"
 testedWithJatosVersions: ["4.0.0"]
 distribution:
   type: archive
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2.1/emergency-evacuation/Emergency-Evacuation.jzip
-sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2.1/emergency-evacuation
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/emergency-evacuation/Emergency-Evacuation.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/emergency-evacuation
 screenshot:
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2.1/emergency-evacuation/screenshot.png
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/emergency-evacuation/screenshot.png
 license:
   name: Apache 2.0
   url: https://www.apache.org/licenses/LICENSE-2.0.txt

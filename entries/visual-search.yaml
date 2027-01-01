@@ -9,10 +9,10 @@ studyVersion: "0.1"
 testedWithJatosVersions: ["3.11.3", "4.0.0"]
 distribution:
   type: archive
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/visual-search/Visual-Search.jzip
-sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.1/visual-search
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/visual-search/Visual-Search.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/visual-search
 screenshot:
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/visual-search/screenshot.png
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/visual-search/screenshot.png
 publicationUrl: https://doi.org/10.1016/0010-0285(80)90005-5
 license:
   name: Apache 2.0

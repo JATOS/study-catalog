@@ -9,10 +9,10 @@ studyVersion: "0.1"
 testedWithJatosVersions: ["3.11.3", "4.0.0"]
 distribution:
   type: archive
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/go-no-go/Go-No-Go.jzip
-sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.1/go-no-go
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/go-no-go/Go-No-Go.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/go-no-go
 screenshot:
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/go-no-go/screenshot.png
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/go-no-go/screenshot.png
 license:
   name: Apache 2.0
   url: https://www.apache.org/licenses/LICENSE-2.0.txt

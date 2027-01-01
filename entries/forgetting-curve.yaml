@@ -1,0 +1,19 @@
+id: forgetting-curve
+title: The Forgetting Curve
+description: Learn six word pairs and test recall over three visits using a Personal Multiple link and the Batch Session.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Memory, Longitudinal, Personal Multiple, Batch Session, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/forgetting-curve/Forgetting-Curve.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/forgetting-curve
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/forgetting-curve/screenshot.png
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

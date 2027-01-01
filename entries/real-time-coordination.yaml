@@ -10,10 +10,10 @@ minJatosVersion: "4.0.0"
 testedWithJatosVersions: ["4.0.0"]
 distribution:
   type: archive
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2.1/real-time-coordination/Real-Time-Coordination.jzip
-sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.2.1/real-time-coordination
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/real-time-coordination/Real-Time-Coordination.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/real-time-coordination
 screenshot:
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.2.1/real-time-coordination/screenshot.png
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/real-time-coordination/screenshot.png
 publicationUrl: https://doi.org/10.1126/science.1193147
 license:
   name: Apache 2.0

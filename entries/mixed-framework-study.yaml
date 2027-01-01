@@ -1,0 +1,19 @@
+id: mixed-framework-study
+title: Mixed Framework Study
+description: Learn words in lab.js, take a jsPsych 8 recognition test and estimate your score in plain HTML. JATOS connects all three components.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Memory, Components, Study Session, jsPsych 8, lab.js]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/mixed-framework-study/Mixed-Framework-Study.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/mixed-framework-study
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/mixed-framework-study/screenshot.png
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt

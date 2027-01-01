@@ -9,10 +9,10 @@ studyVersion: "0.1"
 testedWithJatosVersions: ["3.11.3", "4.0.0"]
 distribution:
   type: archive
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/stroop/Stroop.jzip
-sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.1/stroop
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/stroop/Stroop.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/stroop
 screenshot:
-  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.1/stroop/screenshot.png
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/stroop/screenshot.png
 publicationUrl: https://doi.org/10.1037/h0054651
 license:
   name: Apache 2.0

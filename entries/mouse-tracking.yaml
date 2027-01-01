@@ -1,0 +1,19 @@
+id: mouse-tracking
+title: Mouse Tracking
+description: Classify numbers as smaller or larger than five. JATOS saves each cursor path as soon as the participant chooses.
+authors:
+  - name: JATOS team
+badges: [example]
+tags: [Mouse tracking, Decision making, Incremental submission, JavaScript]
+studyVersion: "0.1"
+minJatosVersion: "4.0.0"
+testedWithJatosVersions: ["4.0.0"]
+distribution:
+  type: archive
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/mouse-tracking/Mouse-Tracking.jzip
+sourceUrl: https://github.com/JATOS/JATOS_example_studies/tree/v0.3/mouse-tracking
+screenshot:
+  url: https://raw.githubusercontent.com/JATOS/JATOS_example_studies/v0.3/mouse-tracking/screenshot.png
+license:
+  name: Apache 2.0
+  url: https://www.apache.org/licenses/LICENSE-2.0.txt
